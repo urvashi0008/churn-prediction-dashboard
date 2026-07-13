@@ -1,0 +1,1201 @@
+customer_id,segment,acquisition_channel,signup_date,tenure_days,num_orders,total_spend,avg_order_value,days_since_last_order,support_tickets,discount_dependency,churned,recency_score,frequency_score,monetary_score,rfm_score,rfm_segment,churn_probability,risk_tier,signup_month
+C00001,Mid-tier,Organic Search,2026-01-29,153,3,169.6,56.53,15,2,0,0,5,2,3,10,New / Low Engagement,0.305,Medium,2026-01
+C00002,Budget,Email,2025-08-26,309,2,42.41,21.2,13,2,1,0,5,1,1,7,New / Low Engagement,0.687,High,2025-08
+C00003,Mid-tier,Organic Search,2026-01-17,165,1,98.8,98.8,39,4,1,0,4,1,2,7,New / Low Engagement,0.475,Medium,2026-01
+C00004,Mid-tier,Organic Search,2025-11-08,235,2,125.23,62.61,42,0,1,0,3,1,2,6,Needs Attention,0.395,Medium,2025-11
+C00005,Premium,Organic Search,2025-09-15,289,7,1629.63,232.8,13,0,0,0,5,4,5,14,Champions,0.056,Low,2025-09
+C00006,Mid-tier,Direct,2025-03-14,474,9,914.48,101.61,24,0,0,0,4,5,5,14,Champions,0.008,Low,2025-03
+C00007,Mid-tier,Paid Social,2025-06-03,393,5,605.59,121.12,8,0,0,0,5,3,4,12,Loyal Customers,0.218,Low,2025-06
+C00008,Budget,Email,2024-03-11,842,12,550.38,45.87,5,0,0,0,5,5,4,14,Champions,0.028,Low,2024-03
+C00009,Budget,Email,2025-02-20,496,7,153.83,21.98,15,1,0,0,5,4,3,12,Loyal Customers,0.175,Low,2025-02
+C00010,Premium,Paid Social,2024-06-19,742,6,1143.5,190.58,106,3,0,1,1,4,5,10,At Risk (High Value),0.617,High,2024-06
+C00011,Mid-tier,Direct,2024-06-10,751,3,158.7,52.9,198,3,1,1,1,2,3,6,Lost / Churned,0.7,High,2024-06
+C00012,Premium,Paid Social,2025-11-16,227,7,1810.01,258.57,21,0,0,0,4,4,5,13,Champions,0.06,Low,2025-11
+C00013,Mid-tier,Direct,2024-11-02,606,6,693.74,115.62,49,3,1,0,3,4,4,11,Needs Attention,0.404,Medium,2024-11
+C00014,Budget,Email,2025-07-18,348,4,120.49,30.12,30,0,0,0,4,3,2,9,Loyal Customers,0.255,Low,2025-07
+C00015,Budget,Direct,2025-02-20,496,1,36.43,36.43,30,4,1,0,4,1,1,6,New / Low Engagement,0.709,High,2025-02
+C00016,Mid-tier,Referral,2026-03-12,111,0,0.0,0.0,111,3,0,1,1,1,1,3,Lost / Churned,0.961,High,2026-03
+C00017,Budget,Organic Search,2025-04-26,431,2,34.93,17.46,149,1,1,1,1,1,1,3,Lost / Churned,0.717,High,2025-04
+C00018,Budget,Direct,2025-02-13,503,3,111.24,37.08,138,0,1,1,1,2,2,5,Lost / Churned,0.555,Medium,2025-02
+C00019,Budget,Direct,2024-07-13,718,7,176.63,25.23,35,0,0,0,4,4,3,11,Loyal Customers,0.166,Low,2024-07
+C00020,Premium,Direct,2025-08-05,330,6,1133.6,188.93,11,0,1,0,5,4,5,14,Champions,0.072,Low,2025-08
+C00021,Mid-tier,Paid Social,2024-01-26,887,7,329.85,47.12,79,1,0,0,2,4,4,10,At Risk (High Value),0.38,Medium,2024-01
+C00022,Premium,Email,2025-09-19,285,5,1371.09,274.22,8,1,0,0,5,3,5,13,Loyal Customers,0.13,Low,2025-09
+C00023,Mid-tier,Paid Social,2024-06-03,758,5,261.4,52.28,46,2,1,0,3,3,3,9,Needs Attention,0.636,High,2024-06
+C00024,Mid-tier,Direct,2024-08-13,687,11,853.34,77.58,36,1,0,0,4,5,5,14,Champions,0.029,Low,2024-08
+C00025,Budget,Paid Social,2024-07-23,708,2,74.04,37.02,188,0,0,1,1,1,2,4,Lost / Churned,0.672,High,2024-07
+C00026,Mid-tier,Paid Social,2024-11-14,594,14,784.5,56.04,27,0,0,0,4,5,5,14,Champions,0.02,Low,2024-11
+C00027,Budget,Direct,2025-11-15,228,1,24.74,24.74,62,3,1,0,2,1,1,4,Lost / Churned,0.53,Medium,2025-11
+C00028,Budget,Organic Search,2025-06-13,383,3,132.43,44.14,108,2,0,1,1,2,2,5,Lost / Churned,0.546,Medium,2025-06
+C00029,Budget,Direct,2025-06-27,369,2,41.64,20.82,148,1,0,1,1,1,1,3,Lost / Churned,0.71,High,2025-06
+C00030,Mid-tier,Paid Social,2024-08-09,691,10,893.91,89.39,19,1,0,0,4,5,5,14,Champions,0.037,Low,2024-08
+C00031,Mid-tier,Referral,2024-03-28,825,12,1377.78,114.82,8,2,0,0,5,5,5,15,Champions,0.034,Low,2024-03
+C00032,Mid-tier,Paid Social,2024-09-29,640,10,1042.95,104.3,46,0,1,0,3,5,5,13,Needs Attention,0.032,Low,2024-09
+C00033,Premium,Email,2024-12-22,556,11,2068.64,188.06,27,0,1,0,4,5,5,14,Champions,0.027,Low,2024-12
+C00034,Budget,Organic Search,2025-07-19,347,2,54.52,27.26,45,3,1,0,3,1,1,5,Needs Attention,0.598,Medium,2025-07
+C00035,Premium,Paid Social,2025-04-12,445,5,1063.54,212.71,31,4,0,0,4,3,5,12,Loyal Customers,0.337,Medium,2025-04
+C00036,Budget,Direct,2025-01-21,526,7,243.91,34.84,49,0,0,0,3,4,3,10,Needs Attention,0.106,Low,2025-01
+C00037,Budget,Paid Social,2024-03-17,836,6,171.96,28.66,128,0,0,1,1,4,3,8,At Risk (High Value),0.601,High,2024-03
+C00038,Mid-tier,Organic Search,2025-03-30,458,3,159.23,53.08,119,0,1,1,1,2,3,6,Lost / Churned,0.521,Medium,2025-03
+C00039,Budget,Direct,2024-05-26,766,6,126.88,21.15,105,1,0,1,1,4,2,7,At Risk (High Value),0.64,High,2024-05
+C00040,Premium,Referral,2024-01-23,890,20,6195.3,309.76,34,0,0,0,4,5,5,14,Champions,0.064,Low,2024-01
+C00041,Mid-tier,Referral,2024-04-20,802,9,855.94,95.1,69,1,0,0,2,5,5,12,At Risk (High Value),0.027,Low,2024-04
+C00042,Premium,Referral,2024-02-03,879,21,5165.23,245.96,1,1,1,0,5,5,5,15,Champions,0.037,Low,2024-02
+C00043,Budget,Email,2024-03-16,837,7,313.99,44.86,58,0,1,0,3,4,4,11,Needs Attention,0.11,Low,2024-03
+C00044,Mid-tier,Referral,2024-06-05,756,9,840.39,93.38,20,0,1,0,4,5,5,14,Champions,0.021,Low,2024-06
+C00045,Budget,Direct,2026-02-24,127,0,0.0,0.0,127,1,1,1,1,1,1,3,Lost / Churned,0.984,High,2026-02
+C00046,Budget,Paid Social,2024-10-06,633,5,189.98,38.0,62,0,1,0,2,3,3,8,Needs Attention,0.424,Medium,2024-10
+C00047,Premium,Paid Social,2024-06-10,751,32,8483.33,265.1,8,0,0,0,5,5,5,15,Champions,0.049,Low,2024-06
+C00048,Budget,Organic Search,2024-12-26,552,4,143.33,35.83,43,1,1,0,3,3,3,9,Needs Attention,0.561,Medium,2024-12
+C00049,Budget,Email,2025-05-28,399,6,128.9,21.48,37,0,0,0,4,4,2,10,Loyal Customers,0.253,Low,2025-05
+C00050,Mid-tier,Email,2024-10-17,622,3,211.16,70.39,52,4,0,0,3,2,3,8,Needs Attention,0.481,Medium,2024-10
+C00051,Budget,Referral,2024-05-10,782,5,182.43,36.49,119,2,0,1,1,3,3,7,Needs Attention,0.637,High,2024-05
+C00052,Mid-tier,Direct,2024-02-08,874,5,459.1,91.82,49,1,0,0,3,3,4,10,Needs Attention,0.576,Medium,2024-02
+C00053,Budget,Email,2024-07-17,714,2,60.67,30.34,200,4,0,1,1,1,1,3,Lost / Churned,0.74,High,2024-07
+C00054,Budget,Email,2025-01-15,532,4,132.68,33.17,56,3,0,0,3,3,2,8,Needs Attention,0.39,Medium,2025-01
+C00055,Premium,Referral,2024-08-17,683,8,923.0,115.38,22,3,0,0,4,4,5,13,Champions,0.251,Low,2024-08
+C00056,Premium,Direct,2025-07-02,364,7,756.74,108.11,24,0,1,0,4,4,5,13,Champions,0.026,Low,2025-07
+C00057,Mid-tier,Organic Search,2026-03-01,122,1,106.12,106.12,45,0,0,0,3,1,2,6,Needs Attention,0.257,Low,2026-03
+C00058,Mid-tier,Paid Social,2024-05-18,774,4,186.45,46.61,92,1,1,1,2,3,3,8,Needs Attention,0.702,High,2024-05
+C00059,Budget,Organic Search,2026-03-29,94,0,0.0,0.0,94,2,0,1,2,1,1,4,Lost / Churned,0.984,High,2026-03
+C00060,Budget,Email,2025-01-11,536,2,87.49,43.74,42,3,0,0,3,1,2,6,Needs Attention,0.616,High,2025-01
+C00061,Budget,Direct,2026-01-04,178,1,38.86,38.86,65,0,1,0,2,1,1,4,Lost / Churned,0.491,Medium,2026-01
+C00062,Mid-tier,Organic Search,2024-03-17,836,7,662.31,94.62,61,1,0,0,2,4,4,10,At Risk (High Value),0.229,Low,2024-03
+C00063,Budget,Organic Search,2024-01-27,886,11,461.69,41.97,42,0,0,0,3,5,4,12,Needs Attention,0.09,Low,2024-01
+C00064,Budget,Direct,2024-05-12,780,14,533.96,38.14,21,0,0,0,4,5,4,13,Champions,0.06,Low,2024-05
+C00065,Premium,Referral,2025-07-31,335,7,834.01,119.14,16,0,0,0,5,4,5,14,Champions,0.036,Low,2025-07
+C00066,Mid-tier,Referral,2025-02-12,504,5,331.53,66.31,107,1,1,1,1,3,4,8,Needs Attention,0.548,Medium,2025-02
+C00067,Budget,Referral,2025-05-24,403,2,31.79,15.89,131,1,0,1,1,1,1,3,Lost / Churned,0.733,High,2025-05
+C00068,Mid-tier,Organic Search,2025-03-17,471,4,199.41,49.85,68,0,0,0,2,3,3,8,Needs Attention,0.367,Medium,2025-03
+C00069,Mid-tier,Referral,2025-07-25,341,4,407.5,101.88,46,0,0,0,3,3,4,10,Needs Attention,0.216,Low,2025-07
+C00070,Mid-tier,Referral,2025-08-30,305,3,211.1,70.37,12,1,0,0,5,2,3,10,New / Low Engagement,0.363,Medium,2025-08
+C00071,Mid-tier,Referral,2025-11-02,241,2,201.98,100.99,67,1,0,0,2,1,3,6,Lost / Churned,0.343,Medium,2025-11
+C00072,Mid-tier,Organic Search,2024-07-14,717,13,647.41,49.8,41,0,0,0,3,5,4,12,Needs Attention,0.042,Low,2024-07
+C00073,Premium,Email,2024-12-19,559,9,2474.16,274.91,28,0,1,0,4,5,5,14,Champions,0.024,Low,2024-12
+C00074,Premium,Email,2025-10-28,246,4,583.47,145.87,22,0,0,0,4,3,4,11,Loyal Customers,0.044,Low,2025-10
+C00075,Budget,Referral,2024-02-08,874,9,133.53,14.84,38,0,0,0,4,5,3,12,Loyal Customers,0.158,Low,2024-02
+C00076,Budget,Referral,2024-09-11,658,4,66.35,16.59,104,1,1,1,1,3,2,6,Needs Attention,0.675,High,2024-09
+C00077,Mid-tier,Referral,2025-01-11,536,7,701.89,100.27,14,0,1,0,5,4,4,13,Champions,0.033,Low,2025-01
+C00078,Budget,Referral,2025-06-16,380,2,49.69,24.84,89,2,0,0,2,1,1,4,Lost / Churned,0.631,High,2025-06
+C00079,Mid-tier,Referral,2026-01-10,172,1,55.25,55.25,55,0,1,0,3,1,1,5,Needs Attention,0.455,Medium,2026-01
+C00080,Premium,Organic Search,2025-04-28,429,7,944.6,134.94,40,2,0,0,3,4,5,12,Needs Attention,0.174,Low,2025-04
+C00081,Mid-tier,Email,2025-06-28,368,2,155.28,77.64,7,1,1,0,5,1,3,9,New / Low Engagement,0.384,Medium,2025-06
+C00082,Budget,Direct,2024-02-04,878,2,70.22,35.11,357,3,1,1,1,1,2,4,Lost / Churned,0.772,High,2024-02
+C00083,Mid-tier,Referral,2025-08-14,321,1,71.68,71.68,129,0,1,1,1,1,2,4,Lost / Churned,0.698,High,2025-08
+C00084,Mid-tier,Direct,2026-01-22,160,1,121.97,121.97,45,1,0,0,3,1,2,6,Needs Attention,0.557,Medium,2026-01
+C00085,Budget,Paid Social,2024-11-03,605,4,125.32,31.33,102,1,0,1,1,3,2,6,Needs Attention,0.602,High,2024-11
+C00086,Budget,Paid Social,2024-02-22,860,3,78.15,26.05,215,1,0,1,1,2,2,5,Lost / Churned,0.771,High,2024-02
+C00087,Premium,Organic Search,2026-02-03,148,4,1311.77,327.94,5,0,0,0,5,3,5,13,Loyal Customers,0.06,Low,2026-02
+C00088,Mid-tier,Paid Social,2025-01-14,533,4,272.64,68.16,67,3,0,0,2,3,4,9,Needs Attention,0.517,Medium,2025-01
+C00089,Mid-tier,Email,2026-01-10,172,1,90.34,90.34,20,0,0,0,4,1,2,7,New / Low Engagement,0.331,Medium,2026-01
+C00090,Premium,Direct,2024-02-04,878,11,2894.76,263.16,13,3,1,0,5,5,5,15,Champions,0.074,Low,2024-02
+C00091,Budget,Email,2024-03-21,832,8,240.78,30.1,12,1,0,0,5,4,3,12,Loyal Customers,0.128,Low,2024-03
+C00092,Budget,Organic Search,2025-12-01,212,1,58.72,58.72,64,1,1,0,2,1,1,4,Lost / Churned,0.509,Medium,2025-12
+C00093,Mid-tier,Email,2024-03-19,834,11,830.24,75.48,59,1,0,0,3,5,5,13,Needs Attention,0.037,Low,2024-03
+C00094,Budget,Paid Social,2026-01-27,155,2,47.66,23.83,8,0,0,0,5,1,1,7,New / Low Engagement,0.413,Medium,2026-01
+C00095,Budget,Organic Search,2024-12-28,550,1,39.39,39.39,323,2,0,1,1,1,1,3,Lost / Churned,0.753,High,2024-12
+C00096,Premium,Paid Social,2025-08-08,327,5,1071.68,214.34,66,0,1,0,2,3,5,10,Needs Attention,0.082,Low,2025-08
+C00097,Budget,Direct,2025-01-24,523,6,276.31,46.05,49,0,0,0,3,4,4,11,Needs Attention,0.312,Medium,2025-01
+C00098,Premium,Paid Social,2025-08-29,306,5,1352.92,270.58,6,2,1,0,5,3,5,13,Loyal Customers,0.151,Low,2025-08
+C00099,Budget,Email,2025-07-01,365,2,80.54,40.27,34,2,0,0,4,1,2,7,New / Low Engagement,0.595,Medium,2025-07
+C00100,Mid-tier,Referral,2024-06-19,742,8,729.02,91.13,55,4,0,0,3,4,5,12,Needs Attention,0.121,Low,2024-06
+C00101,Budget,Paid Social,2025-06-17,379,4,113.35,28.34,29,1,0,0,4,3,2,9,Loyal Customers,0.47,Medium,2025-06
+C00102,Budget,Email,2024-08-25,675,6,234.57,39.09,98,0,0,1,2,4,3,9,At Risk (High Value),0.487,Medium,2024-08
+C00103,Budget,Referral,2025-09-03,301,4,107.39,26.85,40,0,0,0,3,3,2,8,Needs Attention,0.316,Medium,2025-09
+C00104,Budget,Paid Social,2025-08-11,324,3,85.51,28.5,38,1,0,0,4,2,2,8,New / Low Engagement,0.596,Medium,2025-08
+C00105,Budget,Email,2025-07-29,337,2,48.63,24.31,39,2,0,0,4,1,1,6,New / Low Engagement,0.664,High,2025-07
+C00106,Mid-tier,Paid Social,2026-03-10,113,0,0.0,0.0,113,2,0,1,1,1,1,3,Lost / Churned,0.981,High,2026-03
+C00107,Mid-tier,Referral,2025-07-09,357,6,767.44,127.91,50,2,0,0,3,4,5,12,Needs Attention,0.298,Low,2025-07
+C00108,Mid-tier,Paid Social,2024-07-30,701,3,292.1,97.37,170,1,0,1,1,2,4,7,Lost / Churned,0.69,High,2024-07
+C00109,Premium,Paid Social,2025-12-19,194,4,1249.36,312.34,2,2,0,0,5,3,5,13,Loyal Customers,0.106,Low,2025-12
+C00110,Budget,Email,2024-12-01,577,2,70.32,35.16,11,3,1,0,5,1,2,8,New / Low Engagement,0.611,High,2024-12
+C00111,Budget,Referral,2024-10-17,622,5,148.18,29.64,99,1,0,1,2,3,3,8,Needs Attention,0.538,Medium,2024-10
+C00112,Budget,Referral,2024-04-05,817,5,153.68,30.74,44,0,0,0,3,3,3,9,Needs Attention,0.537,Medium,2024-04
+C00113,Budget,Email,2025-12-11,202,1,24.97,24.97,94,0,0,1,2,1,1,4,Lost / Churned,0.523,Medium,2025-12
+C00114,Mid-tier,Paid Social,2025-10-18,256,3,421.91,140.64,6,1,1,0,5,2,4,11,New / Low Engagement,0.349,Medium,2025-10
+C00115,Budget,Organic Search,2025-08-26,309,3,121.47,40.49,39,1,0,0,4,2,2,8,New / Low Engagement,0.499,Medium,2025-08
+C00116,Mid-tier,Paid Social,2026-02-04,147,1,61.22,61.22,56,2,0,0,3,1,1,5,Needs Attention,0.417,Medium,2026-02
+C00117,Mid-tier,Organic Search,2025-01-04,543,7,771.4,110.2,44,3,0,0,3,4,5,12,Needs Attention,0.2,Low,2025-01
+C00118,Budget,Paid Social,2025-07-03,363,3,71.81,23.94,73,2,0,0,2,2,2,6,Lost / Churned,0.607,High,2025-07
+C00119,Mid-tier,Paid Social,2024-05-02,790,18,873.53,48.53,19,0,0,0,4,5,5,14,Champions,0.033,Low,2024-05
+C00120,Mid-tier,Organic Search,2025-02-14,502,8,451.32,56.41,28,0,0,0,4,4,4,12,Champions,0.11,Low,2025-02
+C00121,Budget,Referral,2024-04-16,806,5,115.44,23.09,38,1,0,0,4,3,2,9,Loyal Customers,0.62,High,2024-04
+C00122,Mid-tier,Email,2025-11-09,234,4,444.96,111.24,0,0,1,0,5,3,4,12,Loyal Customers,0.116,Low,2025-11
+C00123,Budget,Referral,2026-02-27,124,0,0.0,0.0,124,0,1,1,1,1,1,3,Lost / Churned,0.984,High,2026-02
+C00124,Mid-tier,Direct,2024-02-11,871,13,846.21,65.09,63,0,0,0,2,5,5,12,At Risk (High Value),0.022,Low,2024-02
+C00125,Budget,Email,2024-06-25,736,3,73.83,24.61,66,0,0,0,2,2,2,6,Lost / Churned,0.614,High,2024-06
+C00126,Budget,Direct,2024-09-12,657,4,126.32,31.58,67,2,0,0,2,3,2,7,Needs Attention,0.663,High,2024-09
+C00127,Premium,Direct,2025-01-01,546,5,1651.56,330.31,27,4,1,0,4,3,5,12,Loyal Customers,0.406,Medium,2025-01
+C00128,Premium,Organic Search,2025-12-21,192,1,320.2,320.2,18,1,0,0,5,1,4,10,New / Low Engagement,0.153,Low,2025-12
+C00129,Budget,Organic Search,2024-04-02,820,8,155.37,19.42,39,0,0,0,4,4,3,11,Loyal Customers,0.152,Low,2024-04
+C00130,Premium,Referral,2024-06-27,734,10,2556.79,255.68,61,3,0,0,2,5,5,12,At Risk (High Value),0.1,Low,2024-06
+C00131,Budget,Paid Social,2025-12-10,203,1,23.48,23.48,85,0,1,0,2,1,1,4,Lost / Churned,0.52,Medium,2025-12
+C00132,Budget,Direct,2025-01-19,528,4,58.58,14.64,93,3,0,1,2,3,1,6,Needs Attention,0.621,High,2025-01
+C00133,Premium,Email,2025-12-22,191,2,223.87,111.94,27,0,0,0,4,1,3,8,New / Low Engagement,0.067,Low,2025-12
+C00134,Mid-tier,Referral,2024-08-31,669,5,237.06,47.41,66,1,0,0,2,3,3,8,Needs Attention,0.556,Medium,2024-08
+C00135,Budget,Direct,2025-01-31,516,4,70.16,17.54,53,0,0,0,3,3,2,8,Needs Attention,0.538,Medium,2025-01
+C00136,Budget,Email,2025-06-19,377,2,51.12,25.56,127,3,0,1,1,1,1,3,Lost / Churned,0.66,High,2025-06
+C00137,Mid-tier,Direct,2024-05-30,762,11,598.42,54.4,4,0,0,0,5,5,4,14,Champions,0.031,Low,2024-05
+C00138,Premium,Referral,2025-02-24,492,4,628.3,157.08,27,1,0,0,4,3,4,11,Loyal Customers,0.28,Low,2025-02
+C00139,Mid-tier,Referral,2024-10-14,625,6,669.61,111.6,12,2,0,0,5,4,4,13,Champions,0.431,Medium,2024-10
+C00140,Premium,Direct,2024-01-30,883,8,1208.87,151.11,64,0,1,0,2,4,5,11,At Risk (High Value),0.081,Low,2024-01
+C00141,Mid-tier,Paid Social,2024-08-14,686,4,356.67,89.17,57,0,0,0,3,3,4,10,Needs Attention,0.532,Medium,2024-08
+C00142,Mid-tier,Email,2025-01-20,527,6,596.15,99.36,41,0,1,0,3,4,4,11,Needs Attention,0.206,Low,2025-01
+C00143,Mid-tier,Paid Social,2024-06-02,759,14,1158.88,82.78,28,0,0,0,4,5,5,14,Champions,0.03,Low,2024-06
+C00144,Mid-tier,Email,2024-04-30,792,3,208.98,69.66,148,1,0,1,1,2,3,6,Lost / Churned,0.628,High,2024-04
+C00145,Premium,Email,2024-05-26,766,13,2229.57,171.51,19,2,0,0,4,5,5,14,Champions,0.063,Low,2024-05
+C00146,Mid-tier,Email,2025-12-04,209,0,0.0,0.0,209,3,0,1,1,1,1,3,Lost / Churned,0.942,High,2025-12
+C00147,Premium,Email,2024-01-20,893,22,3247.64,147.62,19,0,0,0,4,5,5,14,Champions,0.031,Low,2024-01
+C00148,Premium,Referral,2025-04-20,437,6,733.15,122.19,7,3,0,0,5,4,5,14,Champions,0.261,Low,2025-04
+C00149,Budget,Email,2024-10-05,634,6,284.11,47.35,43,1,0,0,3,4,4,11,Needs Attention,0.363,Medium,2024-10
+C00150,Budget,Email,2024-04-25,797,3,134.3,44.77,144,0,0,1,1,2,3,6,Lost / Churned,0.586,Medium,2024-04
+C00151,Budget,Paid Social,2025-05-08,419,3,78.67,26.22,35,0,0,0,4,2,2,8,New / Low Engagement,0.534,Medium,2025-05
+C00152,Budget,Referral,2024-10-11,628,8,140.18,17.52,8,1,0,0,5,4,3,12,Loyal Customers,0.212,Low,2024-10
+C00153,Budget,Paid Social,2025-04-10,447,3,65.18,21.73,51,1,0,0,3,2,2,7,Needs Attention,0.637,High,2025-04
+C00154,Budget,Paid Social,2025-05-19,408,2,50.5,25.25,132,2,1,1,1,1,1,3,Lost / Churned,0.675,High,2025-05
+C00155,Budget,Email,2024-02-17,865,6,276.69,46.12,82,1,0,0,2,4,4,10,At Risk (High Value),0.463,Medium,2024-02
+C00156,Mid-tier,Email,2025-03-04,484,3,372.61,124.2,25,2,1,0,4,2,4,10,New / Low Engagement,0.483,Medium,2025-03
+C00157,Mid-tier,Direct,2025-10-09,265,3,213.8,71.27,51,2,0,0,3,2,3,8,Needs Attention,0.331,Medium,2025-10
+C00158,Mid-tier,Email,2025-11-21,222,3,212.49,70.83,20,0,0,0,4,2,3,9,New / Low Engagement,0.178,Low,2025-11
+C00159,Budget,Organic Search,2025-12-08,205,1,45.19,45.19,109,1,0,1,1,1,1,3,Lost / Churned,0.524,Medium,2025-12
+C00160,Mid-tier,Direct,2025-02-02,514,3,175.28,58.43,41,2,1,0,3,2,3,8,Needs Attention,0.542,Medium,2025-02
+C00161,Premium,Referral,2026-02-12,139,1,307.94,307.94,50,0,0,0,3,1,4,8,Needs Attention,0.123,Low,2026-02
+C00162,Budget,Direct,2024-05-02,790,5,135.51,27.1,37,1,1,0,4,3,3,10,Loyal Customers,0.624,High,2024-05
+C00163,Budget,Paid Social,2024-07-07,724,7,236.57,33.8,70,0,0,0,2,4,3,9,At Risk (High Value),0.144,Low,2024-07
+C00164,Mid-tier,Organic Search,2025-01-30,517,8,553.87,69.23,16,0,0,0,5,4,4,13,Champions,0.03,Low,2025-01
+C00165,Mid-tier,Organic Search,2026-02-03,148,1,78.51,78.51,58,2,1,0,3,1,2,6,Needs Attention,0.386,Medium,2026-02
+C00166,Budget,Referral,2025-02-21,495,3,83.17,27.72,65,1,1,0,2,2,2,6,Lost / Churned,0.621,High,2025-02
+C00167,Mid-tier,Referral,2025-09-13,291,3,175.91,58.64,24,1,0,0,4,2,3,9,New / Low Engagement,0.373,Medium,2025-09
+C00168,Premium,Referral,2024-01-12,901,17,3927.8,231.05,28,0,1,0,4,5,5,14,Champions,0.021,Low,2024-01
+C00169,Budget,Referral,2024-05-17,775,7,244.45,34.92,16,1,0,0,5,4,3,12,Loyal Customers,0.294,Low,2024-05
+C00170,Mid-tier,Direct,2025-04-28,429,10,933.62,93.36,3,0,0,0,5,5,5,15,Champions,0.007,Low,2025-04
+C00171,Premium,Organic Search,2024-02-10,872,18,5194.6,288.59,16,2,0,0,5,5,5,15,Champions,0.063,Low,2024-02
+C00172,Premium,Referral,2024-03-28,825,16,2586.93,161.68,32,1,0,0,4,5,5,14,Champions,0.039,Low,2024-03
+C00173,Budget,Referral,2025-05-03,424,3,105.23,35.08,102,0,0,1,1,2,2,5,Lost / Churned,0.395,Medium,2025-05
+C00174,Budget,Referral,2024-04-19,803,8,156.82,19.6,36,0,0,0,4,4,3,11,Loyal Customers,0.145,Low,2024-04
+C00175,Budget,Direct,2025-09-20,284,1,28.79,28.79,154,0,0,1,1,1,1,3,Lost / Churned,0.595,Medium,2025-09
+C00176,Budget,Paid Social,2025-01-14,533,9,175.15,19.46,9,0,0,0,5,5,3,13,Loyal Customers,0.102,Low,2025-01
+C00177,Budget,Paid Social,2025-06-14,382,1,17.13,17.13,194,3,0,1,1,1,1,3,Lost / Churned,0.703,High,2025-06
+C00178,Budget,Direct,2024-07-18,713,5,167.06,33.41,104,0,1,1,1,3,3,7,Needs Attention,0.596,Medium,2024-07
+C00179,Budget,Email,2025-08-23,312,4,179.77,44.94,65,0,0,0,2,3,3,8,Needs Attention,0.198,Low,2025-08
+C00180,Budget,Paid Social,2025-05-02,425,3,70.56,23.52,100,1,1,1,1,2,2,5,Lost / Churned,0.636,High,2025-05
+C00181,Budget,Organic Search,2024-05-02,790,5,196.72,39.34,94,2,0,1,2,3,3,8,Needs Attention,0.636,High,2024-05
+C00182,Mid-tier,Direct,2024-12-21,557,8,569.9,71.24,79,0,0,0,2,4,4,10,At Risk (High Value),0.019,Low,2024-12
+C00183,Mid-tier,Organic Search,2026-01-08,174,1,50.33,50.33,5,1,0,0,5,1,1,7,New / Low Engagement,0.483,Medium,2026-01
+C00184,Budget,Direct,2025-06-30,366,4,160.19,40.05,56,0,0,0,3,3,3,9,Needs Attention,0.301,Medium,2025-06
+C00185,Budget,Referral,2025-11-26,217,1,41.64,41.64,10,1,0,0,5,1,1,7,New / Low Engagement,0.542,Medium,2025-11
+C00186,Mid-tier,Email,2024-03-21,832,5,330.77,66.15,124,1,1,1,1,3,4,8,Needs Attention,0.581,Medium,2024-03
+C00187,Premium,Direct,2025-06-17,379,8,2273.22,284.15,3,0,1,0,5,4,5,14,Champions,0.035,Low,2025-06
+C00188,Mid-tier,Paid Social,2024-01-30,883,9,463.09,51.45,49,3,0,0,3,5,4,12,Needs Attention,0.185,Low,2024-01
+C00189,Budget,Organic Search,2025-12-05,208,1,36.77,36.77,60,1,1,0,3,1,1,5,Needs Attention,0.514,Medium,2025-12
+C00190,Budget,Direct,2025-03-23,465,4,120.97,30.24,33,2,0,0,4,3,2,9,Loyal Customers,0.539,Medium,2025-03
+C00191,Premium,Paid Social,2024-05-19,773,12,2016.7,168.06,1,1,1,0,5,5,5,15,Champions,0.076,Low,2024-05
+C00192,Budget,Organic Search,2024-07-22,709,5,155.85,31.17,1,1,0,0,5,3,3,11,Loyal Customers,0.567,Medium,2024-07
+C00193,Budget,Email,2024-11-28,580,4,65.39,16.35,31,1,0,0,4,3,2,9,Loyal Customers,0.598,Medium,2024-11
+C00194,Budget,Paid Social,2025-12-19,194,1,29.32,29.32,76,1,1,0,2,1,1,4,Lost / Churned,0.533,Medium,2025-12
+C00195,Budget,Email,2025-01-01,546,7,280.19,40.03,52,0,0,0,3,4,4,11,Needs Attention,0.096,Low,2025-01
+C00196,Budget,Direct,2024-09-01,668,3,72.11,24.04,50,4,0,0,3,2,2,7,Needs Attention,0.663,High,2024-09
+C00197,Mid-tier,Paid Social,2024-07-01,730,8,1000.0,125.0,87,1,1,0,2,4,5,11,At Risk (High Value),0.138,Low,2024-07
+C00198,Budget,Organic Search,2026-01-21,161,0,0.0,0.0,161,4,0,1,1,1,1,3,Lost / Churned,0.977,High,2026-01
+C00199,Mid-tier,Paid Social,2024-07-16,715,8,684.9,85.61,46,1,1,0,3,4,4,11,Needs Attention,0.108,Low,2024-07
+C00200,Budget,Direct,2024-08-07,693,5,138.37,27.67,23,2,0,0,4,3,3,10,Loyal Customers,0.589,Medium,2024-08
+C00201,Premium,Direct,2025-07-23,343,4,1069.27,267.32,25,0,0,0,4,3,5,12,Loyal Customers,0.062,Low,2025-07
+C00202,Mid-tier,Direct,2024-04-07,815,4,372.62,93.16,170,2,0,1,1,3,4,8,Needs Attention,0.69,High,2024-04
+C00203,Budget,Referral,2025-06-20,376,4,66.54,16.64,13,0,0,0,5,3,2,10,Loyal Customers,0.524,Medium,2025-06
+C00204,Mid-tier,Organic Search,2025-07-15,351,3,241.68,80.56,71,1,0,0,2,2,3,7,Lost / Churned,0.391,Medium,2025-07
+C00205,Budget,Email,2024-11-27,581,7,253.45,36.21,33,0,0,0,4,4,3,11,Loyal Customers,0.069,Low,2024-11
+C00206,Mid-tier,Organic Search,2024-12-17,561,7,616.81,88.12,34,1,1,0,4,4,4,12,Champions,0.159,Low,2024-12
+C00207,Mid-tier,Referral,2024-04-20,802,6,297.25,49.54,74,1,1,0,2,4,4,10,At Risk (High Value),0.59,Medium,2024-04
+C00208,Budget,Referral,2024-08-29,671,4,238.01,59.5,114,0,1,1,1,3,3,7,Needs Attention,0.554,Medium,2024-08
+C00209,Mid-tier,Paid Social,2025-03-03,485,4,259.25,64.81,15,4,0,0,5,3,3,11,Loyal Customers,0.5,Medium,2025-03
+C00210,Premium,Paid Social,2025-11-02,241,4,1262.97,315.74,20,0,0,0,4,3,5,12,Loyal Customers,0.057,Low,2025-11
+C00211,Mid-tier,Organic Search,2024-05-14,778,7,400.17,57.17,49,1,1,0,3,4,4,11,Needs Attention,0.407,Medium,2024-05
+C00212,Premium,Paid Social,2024-03-08,845,12,1823.16,151.93,42,1,0,0,3,5,5,13,Needs Attention,0.055,Low,2024-03
+C00213,Mid-tier,Paid Social,2025-04-19,438,3,319.28,106.43,101,2,1,1,1,2,4,7,Lost / Churned,0.598,Medium,2025-04
+C00214,Premium,Organic Search,2024-09-13,656,8,1425.24,178.16,94,2,1,1,2,4,5,11,At Risk (High Value),0.555,Medium,2024-09
+C00215,Budget,Paid Social,2024-04-30,792,3,131.21,43.74,38,0,0,0,4,2,2,8,New / Low Engagement,0.609,High,2024-04
+C00216,Mid-tier,Organic Search,2024-09-07,662,9,905.21,100.58,72,1,0,0,2,5,5,12,At Risk (High Value),0.039,Low,2024-09
+C00217,Mid-tier,Email,2025-07-17,349,6,300.46,50.08,7,0,0,0,5,4,4,13,Champions,0.186,Low,2025-07
+C00218,Budget,Direct,2025-05-23,404,2,73.75,36.88,122,1,1,1,1,1,2,4,Lost / Churned,0.658,High,2025-05
+C00219,Budget,Direct,2025-02-28,488,2,53.52,26.76,203,1,0,1,1,1,1,3,Lost / Churned,0.679,High,2025-02
+C00220,Budget,Referral,2024-12-15,563,1,36.17,36.17,180,4,0,1,1,1,1,3,Lost / Churned,0.705,High,2024-12
+C00221,Mid-tier,Paid Social,2025-05-08,419,3,184.46,61.49,18,3,0,0,5,2,3,10,New / Low Engagement,0.448,Medium,2025-05
+C00222,Mid-tier,Referral,2024-03-08,845,17,1892.53,111.33,41,0,0,0,3,5,5,13,Needs Attention,0.014,Low,2024-03
+C00223,Mid-tier,Referral,2024-01-24,889,5,348.28,69.66,64,3,1,0,2,3,4,9,Needs Attention,0.622,High,2024-01
+C00224,Mid-tier,Direct,2024-09-07,662,4,249.59,62.4,155,3,0,1,1,3,3,7,Needs Attention,0.679,High,2024-09
+C00225,Budget,Paid Social,2025-12-31,182,1,28.88,28.88,76,0,0,0,2,1,1,4,Lost / Churned,0.472,Medium,2025-12
+C00226,Budget,Email,2025-04-26,431,4,93.26,23.32,2,3,0,0,5,3,2,10,Loyal Customers,0.549,Medium,2025-04
+C00227,Budget,Direct,2024-05-10,782,5,148.16,29.63,122,2,1,1,1,3,3,7,Needs Attention,0.671,High,2024-05
+C00228,Budget,Paid Social,2024-06-26,735,5,176.25,35.25,64,4,0,0,2,3,3,8,Needs Attention,0.616,High,2024-06
+C00229,Mid-tier,Direct,2026-02-12,139,2,208.86,104.43,50,0,1,0,3,1,3,7,Needs Attention,0.214,Low,2026-02
+C00230,Premium,Referral,2025-03-21,467,5,1430.29,286.06,97,4,0,1,2,3,5,10,Needs Attention,0.574,Medium,2025-03
+C00231,Mid-tier,Email,2025-01-25,522,8,668.31,83.54,38,0,1,0,4,4,4,12,Champions,0.018,Low,2025-01
+C00232,Budget,Email,2025-01-28,519,5,142.91,28.58,88,1,0,0,2,3,3,8,Needs Attention,0.346,Medium,2025-01
+C00233,Premium,Referral,2025-04-21,436,6,1512.02,252.0,7,1,1,0,5,4,5,14,Champions,0.23,Low,2025-04
+C00234,Budget,Direct,2026-02-06,145,1,27.97,27.97,40,0,0,0,3,1,1,5,Needs Attention,0.332,Medium,2026-02
+C00235,Mid-tier,Referral,2025-05-11,416,2,122.04,61.02,6,3,1,0,5,1,2,8,New / Low Engagement,0.515,Medium,2025-05
+C00236,Mid-tier,Referral,2024-06-28,733,10,635.19,63.52,20,1,0,0,4,5,4,13,Champions,0.034,Low,2024-06
+C00237,Premium,Email,2025-01-26,521,5,1372.81,274.56,26,2,1,0,4,3,5,12,Loyal Customers,0.374,Medium,2025-01
+C00238,Mid-tier,Direct,2024-12-11,567,3,256.14,85.38,77,0,1,0,2,2,3,7,Lost / Churned,0.47,Medium,2024-12
+C00239,Budget,Direct,2025-11-03,240,2,102.59,51.3,39,1,1,0,4,1,2,7,New / Low Engagement,0.457,Medium,2025-11
+C00240,Budget,Organic Search,2025-12-13,200,0,0.0,0.0,200,2,1,1,1,1,1,3,Lost / Churned,0.974,High,2025-12
+C00241,Mid-tier,Referral,2024-09-20,649,11,636.49,57.86,16,2,0,0,5,5,4,14,Champions,0.04,Low,2024-09
+C00242,Mid-tier,Email,2025-03-22,466,3,225.82,75.27,98,3,1,1,2,2,3,7,Lost / Churned,0.496,Medium,2025-03
+C00243,Premium,Organic Search,2025-01-09,538,10,2195.24,219.52,30,0,0,0,4,5,5,14,Champions,0.028,Low,2025-01
+C00244,Budget,Direct,2025-04-14,443,4,197.79,49.45,55,1,0,0,3,3,3,9,Needs Attention,0.388,Medium,2025-04
+C00245,Budget,Direct,2024-06-23,738,4,149.63,37.41,163,3,1,1,1,3,3,7,Needs Attention,0.71,High,2024-06
+C00246,Mid-tier,Referral,2024-03-05,848,14,769.33,54.95,59,1,0,0,3,5,5,13,Needs Attention,0.04,Low,2024-03
+C00247,Premium,Direct,2025-06-03,393,2,302.03,151.01,79,2,1,0,2,1,4,7,Lost / Churned,0.264,Low,2025-06
+C00248,Budget,Paid Social,2025-03-21,467,1,24.26,24.26,303,3,0,1,1,1,1,3,Lost / Churned,0.744,High,2025-03
+C00249,Budget,Organic Search,2024-03-13,840,3,106.16,35.39,37,1,1,0,4,2,2,8,New / Low Engagement,0.701,High,2024-03
+C00250,Mid-tier,Organic Search,2025-03-22,466,2,105.11,52.55,108,1,0,1,1,1,2,4,Lost / Churned,0.589,Medium,2025-03
+C00251,Budget,Organic Search,2025-04-21,436,5,156.23,31.25,54,0,0,0,3,3,3,9,Needs Attention,0.335,Medium,2025-04
+C00252,Mid-tier,Paid Social,2024-09-10,659,3,185.89,61.96,239,3,0,1,1,2,3,6,Lost / Churned,0.694,High,2024-09
+C00253,Mid-tier,Organic Search,2025-04-08,449,5,368.63,73.73,62,2,0,0,2,3,4,9,Needs Attention,0.475,Medium,2025-04
+C00254,Budget,Referral,2025-10-03,271,1,20.91,20.91,95,3,1,1,2,1,1,4,Lost / Churned,0.59,Medium,2025-10
+C00255,Mid-tier,Direct,2025-07-09,357,5,435.02,87.0,12,2,0,0,5,3,4,12,Loyal Customers,0.33,Medium,2025-07
+C00256,Budget,Direct,2024-04-26,796,5,169.84,33.97,3,2,0,0,5,3,3,11,Loyal Customers,0.611,High,2024-04
+C00257,Mid-tier,Referral,2025-04-07,450,4,379.51,94.88,33,4,0,0,4,3,4,11,Loyal Customers,0.482,Medium,2025-04
+C00258,Premium,Direct,2025-10-04,270,4,453.15,113.29,57,2,0,0,3,3,4,10,Needs Attention,0.151,Low,2025-10
+C00259,Budget,Direct,2025-07-15,351,2,50.25,25.12,31,0,0,0,4,1,1,6,New / Low Engagement,0.569,Medium,2025-07
+C00260,Premium,Direct,2024-06-13,748,11,2963.12,269.37,38,4,0,0,4,5,5,14,Champions,0.121,Low,2024-06
+C00261,Mid-tier,Direct,2025-11-13,230,1,72.57,72.57,91,3,0,1,2,1,2,5,Lost / Churned,0.574,Medium,2025-11
+C00262,Budget,Organic Search,2025-02-15,501,5,187.78,37.56,68,0,1,0,2,3,3,8,Needs Attention,0.378,Medium,2025-02
+C00263,Budget,Email,2025-01-13,534,6,164.91,27.48,38,0,1,0,4,4,3,11,Loyal Customers,0.292,Low,2025-01
+C00264,Premium,Email,2024-03-31,822,13,1505.91,115.84,65,0,1,0,2,5,5,12,At Risk (High Value),0.056,Low,2024-03
+C00265,Mid-tier,Referral,2025-06-08,388,4,418.32,104.58,78,0,0,0,2,3,4,9,Needs Attention,0.237,Low,2025-06
+C00266,Mid-tier,Paid Social,2026-02-22,129,1,46.58,46.58,26,1,0,0,4,1,1,6,New / Low Engagement,0.422,Medium,2026-02
+C00267,Budget,Direct,2025-08-16,319,3,87.1,29.03,67,0,1,0,2,2,2,6,Lost / Churned,0.575,Medium,2025-08
+C00268,Mid-tier,Direct,2025-06-28,368,3,248.32,82.77,81,3,0,0,2,2,3,7,Lost / Churned,0.39,Medium,2025-06
+C00269,Premium,Paid Social,2025-12-27,186,3,411.06,137.02,3,0,1,0,5,2,4,11,New / Low Engagement,0.129,Low,2025-12
+C00270,Mid-tier,Organic Search,2024-07-20,711,4,171.82,42.95,25,1,1,0,4,3,3,10,Loyal Customers,0.679,High,2024-07
+C00271,Mid-tier,Referral,2025-08-16,319,5,354.31,70.86,31,1,0,0,4,3,4,11,Loyal Customers,0.339,Medium,2025-08
+C00272,Mid-tier,Email,2025-11-20,223,5,451.21,90.24,20,0,0,0,4,3,4,11,Loyal Customers,0.108,Low,2025-11
+C00273,Budget,Email,2024-08-19,681,2,55.08,27.54,137,3,1,1,1,1,1,3,Lost / Churned,0.691,High,2024-08
+C00274,Budget,Email,2025-06-19,377,7,303.14,43.31,12,0,0,0,5,4,4,13,Champions,0.069,Low,2025-06
+C00275,Budget,Email,2025-06-07,389,2,48.5,24.25,71,0,1,0,2,1,1,4,Lost / Churned,0.621,High,2025-06
+C00276,Premium,Email,2025-09-11,293,3,832.01,277.34,67,1,1,0,2,2,5,9,Lost / Churned,0.207,Low,2025-09
+C00277,Premium,Organic Search,2025-03-16,472,14,3712.99,265.21,12,1,0,0,5,5,5,15,Champions,0.033,Low,2025-03
+C00278,Budget,Referral,2025-08-29,306,0,0.0,0.0,306,3,1,1,1,1,1,3,Lost / Churned,0.971,High,2025-08
+C00279,Budget,Email,2025-08-04,331,2,72.0,36.0,4,0,0,0,5,1,2,8,New / Low Engagement,0.494,Medium,2025-08
+C00280,Budget,Email,2025-05-29,398,3,123.07,41.02,35,0,1,0,4,2,2,8,New / Low Engagement,0.388,Medium,2025-05
+C00281,Budget,Organic Search,2026-01-04,178,1,34.15,34.15,95,0,1,1,2,1,1,4,Lost / Churned,0.491,Medium,2026-01
+C00282,Budget,Referral,2025-03-19,469,3,104.5,34.83,58,1,1,0,3,2,2,7,Needs Attention,0.558,Medium,2025-03
+C00283,Budget,Direct,2025-09-21,283,1,41.55,41.55,23,4,0,0,4,1,1,6,New / Low Engagement,0.62,High,2025-09
+C00284,Mid-tier,Referral,2025-03-21,467,4,294.26,73.56,45,3,0,0,3,3,4,10,Needs Attention,0.499,Medium,2025-03
+C00285,Premium,Email,2025-10-24,250,5,1436.43,287.29,35,0,1,0,4,3,5,12,Loyal Customers,0.096,Low,2025-10
+C00286,Premium,Email,2026-01-11,171,2,655.17,327.58,33,1,0,0,4,1,4,9,New / Low Engagement,0.114,Low,2026-01
+C00287,Mid-tier,Referral,2024-12-03,575,4,385.07,96.27,17,3,0,0,5,3,4,12,Loyal Customers,0.539,Medium,2024-12
+C00288,Budget,Paid Social,2024-10-11,628,6,292.85,48.81,77,0,0,0,2,4,4,10,At Risk (High Value),0.389,Medium,2024-10
+C00289,Premium,Email,2024-09-18,651,5,976.71,195.34,96,2,1,1,2,3,5,10,Needs Attention,0.578,Medium,2024-09
+C00290,Premium,Organic Search,2024-06-13,748,20,5015.24,250.76,8,0,0,0,5,5,5,15,Champions,0.024,Low,2024-06
+C00291,Premium,Email,2024-05-01,791,12,1717.36,143.11,12,4,0,0,5,5,5,15,Champions,0.12,Low,2024-05
+C00292,Premium,Direct,2025-12-27,186,8,2007.99,251.0,16,0,0,0,5,4,5,14,Champions,0.023,Low,2025-12
+C00293,Budget,Paid Social,2024-11-19,589,3,99.56,33.19,87,4,0,0,2,2,2,6,Lost / Churned,0.635,High,2024-11
+C00294,Premium,Email,2024-02-11,871,6,1300.42,216.74,70,1,0,0,2,4,5,11,At Risk (High Value),0.369,Medium,2024-02
+C00295,Budget,Organic Search,2024-12-02,576,3,52.48,17.49,113,2,0,1,1,2,1,4,Lost / Churned,0.688,High,2024-12
+C00296,Budget,Organic Search,2025-11-02,241,1,26.62,26.62,17,4,0,0,5,1,1,7,New / Low Engagement,0.509,Medium,2025-11
+C00297,Budget,Organic Search,2026-01-31,151,0,0.0,0.0,151,0,0,1,1,1,1,3,Lost / Churned,0.985,High,2026-01
+C00298,Premium,Organic Search,2024-01-22,891,17,4995.87,293.87,8,2,1,0,5,5,5,15,Champions,0.083,Low,2024-01
+C00299,Budget,Email,2025-11-07,236,3,111.19,37.06,50,0,0,0,3,2,2,7,Needs Attention,0.254,Low,2025-11
+C00300,Mid-tier,Email,2026-02-14,137,2,151.54,75.77,2,0,0,0,5,1,3,9,New / Low Engagement,0.159,Low,2026-02
+C00301,Mid-tier,Organic Search,2025-02-08,508,8,443.71,55.46,25,1,0,0,4,4,4,12,Champions,0.244,Low,2025-02
+C00302,Mid-tier,Organic Search,2024-11-04,604,7,716.83,102.4,48,1,1,0,3,4,4,11,Needs Attention,0.167,Low,2024-11
+C00303,Budget,Direct,2026-01-12,170,0,0.0,0.0,170,3,0,1,1,1,1,3,Lost / Churned,0.98,High,2026-01
+C00304,Budget,Referral,2025-07-20,346,2,29.68,14.84,29,1,0,0,4,1,1,6,New / Low Engagement,0.719,High,2025-07
+C00305,Budget,Paid Social,2025-06-03,393,3,63.4,21.13,9,0,0,0,5,2,2,9,New / Low Engagement,0.566,Medium,2025-06
+C00306,Budget,Paid Social,2025-09-28,276,1,22.16,22.16,135,0,0,1,1,1,1,3,Lost / Churned,0.674,High,2025-09
+C00307,Budget,Paid Social,2024-08-02,698,5,159.29,31.86,92,0,1,1,2,3,3,8,Needs Attention,0.639,High,2024-08
+C00308,Budget,Direct,2025-09-10,294,1,27.28,27.28,23,4,0,0,4,1,1,6,New / Low Engagement,0.637,High,2025-09
+C00309,Mid-tier,Organic Search,2025-07-29,337,6,262.85,43.81,39,1,0,0,4,4,3,11,Loyal Customers,0.343,Medium,2025-07
+C00310,Mid-tier,Email,2025-01-04,543,6,592.85,98.81,53,2,0,0,3,4,4,11,Needs Attention,0.262,Low,2025-01
+C00311,Budget,Organic Search,2025-11-07,236,2,112.37,56.19,55,1,0,0,3,1,2,6,Needs Attention,0.424,Medium,2025-11
+C00312,Budget,Referral,2024-12-18,560,6,97.97,16.33,12,1,0,0,5,4,2,11,Loyal Customers,0.523,Medium,2024-12
+C00313,Mid-tier,Paid Social,2024-04-05,817,7,559.74,79.96,8,0,0,0,5,4,4,13,Champions,0.089,Low,2024-04
+C00314,Premium,Direct,2026-01-01,181,3,817.56,272.52,33,1,0,0,4,2,5,11,New / Low Engagement,0.097,Low,2026-01
+C00315,Budget,Referral,2025-04-10,447,1,18.54,18.54,1,3,1,0,5,1,1,7,New / Low Engagement,0.683,High,2025-04
+C00316,Mid-tier,Email,2025-08-25,310,1,96.16,96.16,121,3,0,1,1,1,2,4,Lost / Churned,0.694,High,2025-08
+C00317,Budget,Paid Social,2024-05-27,765,7,218.27,31.18,49,1,0,0,3,4,3,10,Needs Attention,0.287,Low,2024-05
+C00318,Mid-tier,Organic Search,2024-11-08,600,3,356.99,119.0,134,3,0,1,1,2,4,7,Lost / Churned,0.639,High,2024-11
+C00319,Mid-tier,Paid Social,2026-02-19,132,0,0.0,0.0,132,2,0,1,1,1,1,3,Lost / Churned,0.974,High,2026-02
+C00320,Budget,Direct,2025-11-11,232,0,0.0,0.0,232,3,1,1,1,1,1,3,Lost / Churned,0.971,High,2025-11
+C00321,Budget,Referral,2025-10-23,251,3,56.79,18.93,63,0,0,0,2,2,1,5,Lost / Churned,0.478,Medium,2025-10
+C00322,Mid-tier,Direct,2024-01-20,893,9,486.39,54.04,34,0,1,0,4,5,4,13,Champions,0.047,Low,2024-01
+C00323,Mid-tier,Referral,2024-07-04,727,12,570.32,47.53,26,0,1,0,4,5,4,13,Champions,0.04,Low,2024-07
+C00324,Budget,Direct,2025-04-07,450,2,26.29,13.14,122,4,0,1,1,1,1,3,Lost / Churned,0.645,High,2025-04
+C00325,Budget,Paid Social,2025-08-22,313,2,104.1,52.05,29,0,0,0,4,1,2,7,New / Low Engagement,0.355,Medium,2025-08
+C00326,Mid-tier,Referral,2025-11-29,214,1,98.48,98.48,55,4,0,0,3,1,2,6,Needs Attention,0.504,Medium,2025-11
+C00327,Mid-tier,Organic Search,2025-12-09,204,1,58.47,58.47,53,1,1,0,3,1,1,5,Needs Attention,0.502,Medium,2025-12
+C00328,Mid-tier,Direct,2024-03-24,829,7,667.25,95.32,38,0,1,0,4,4,4,12,Champions,0.069,Low,2024-03
+C00329,Mid-tier,Paid Social,2024-08-27,673,8,835.8,104.47,28,0,0,0,4,4,5,13,Champions,0.053,Low,2024-08
+C00330,Premium,Direct,2025-09-21,283,6,986.74,164.46,8,1,0,0,5,4,5,14,Champions,0.111,Low,2025-09
+C00331,Budget,Direct,2024-01-26,887,7,322.16,46.02,90,2,0,0,2,4,4,10,At Risk (High Value),0.379,Medium,2024-01
+C00332,Mid-tier,Email,2025-08-15,320,1,66.28,66.28,150,3,0,1,1,1,2,4,Lost / Churned,0.707,High,2025-08
+C00333,Budget,Referral,2025-09-17,287,3,98.12,32.71,27,2,0,0,4,2,2,8,New / Low Engagement,0.51,Medium,2025-09
+C00334,Premium,Direct,2024-04-13,809,9,1400.14,155.57,44,2,0,0,3,5,5,13,Needs Attention,0.122,Low,2024-04
+C00335,Budget,Organic Search,2025-06-14,382,3,100.48,33.49,11,0,0,0,5,2,2,9,New / Low Engagement,0.391,Medium,2025-06
+C00336,Mid-tier,Email,2025-09-06,298,2,190.58,95.29,74,1,1,0,2,1,3,6,Lost / Churned,0.316,Medium,2025-09
+C00337,Budget,Direct,2024-08-06,694,3,52.77,17.59,34,4,1,0,4,2,1,7,New / Low Engagement,0.727,High,2024-08
+C00338,Mid-tier,Referral,2024-02-14,868,13,1456.39,112.03,34,0,1,0,4,5,5,14,Champions,0.022,Low,2024-02
+C00339,Budget,Paid Social,2024-02-24,858,11,405.72,36.88,24,0,0,0,4,5,4,13,Champions,0.087,Low,2024-02
+C00340,Budget,Direct,2024-03-27,826,10,188.69,18.87,100,1,0,1,1,5,3,9,At Risk (High Value),0.139,Low,2024-03
+C00341,Budget,Direct,2024-05-21,771,3,166.72,55.57,20,2,0,0,4,2,3,9,New / Low Engagement,0.653,High,2024-05
+C00342,Budget,Paid Social,2025-04-30,427,4,86.54,21.64,75,1,0,0,2,3,2,7,Needs Attention,0.586,Medium,2025-04
+C00343,Mid-tier,Email,2025-11-05,238,2,215.68,107.84,81,1,0,0,2,1,3,6,Lost / Churned,0.257,Low,2025-11
+C00344,Budget,Referral,2025-08-04,331,3,102.43,34.14,22,1,0,0,4,2,2,8,New / Low Engagement,0.486,Medium,2025-08
+C00345,Budget,Direct,2024-06-30,731,2,31.37,15.69,129,1,1,1,1,1,1,3,Lost / Churned,0.824,High,2024-06
+C00346,Mid-tier,Paid Social,2024-11-30,578,7,736.33,105.19,83,0,1,0,2,4,5,11,At Risk (High Value),0.058,Low,2024-11
+C00347,Mid-tier,Direct,2025-05-17,410,3,223.97,74.66,27,2,1,0,4,2,3,9,New / Low Engagement,0.459,Medium,2025-05
+C00348,Budget,Paid Social,2025-12-16,197,1,36.54,36.54,38,4,1,0,4,1,1,6,New / Low Engagement,0.542,Medium,2025-12
+C00349,Budget,Paid Social,2025-05-20,407,4,111.15,27.79,46,0,0,0,3,3,2,8,Needs Attention,0.355,Medium,2025-05
+C00350,Budget,Paid Social,2025-02-10,506,4,62.59,15.65,40,2,1,0,3,3,2,8,Needs Attention,0.687,High,2025-02
+C00351,Budget,Email,2024-06-21,740,3,52.01,17.34,142,2,1,1,1,2,1,4,Lost / Churned,0.8,High,2024-06
+C00352,Mid-tier,Organic Search,2025-02-03,513,5,408.7,81.74,8,1,1,0,5,3,4,12,Loyal Customers,0.489,Medium,2025-02
+C00353,Budget,Direct,2024-04-20,802,8,307.01,38.38,94,1,0,1,2,4,4,10,At Risk (High Value),0.363,Medium,2024-04
+C00354,Premium,Direct,2024-06-24,737,31,5258.53,169.63,18,0,0,0,5,5,5,15,Champions,0.031,Low,2024-06
+C00355,Budget,Email,2025-06-01,395,4,148.3,37.08,57,0,0,0,3,3,3,9,Needs Attention,0.24,Low,2025-06
+C00356,Mid-tier,Email,2024-03-14,839,5,375.88,75.18,41,0,0,0,3,3,4,10,Needs Attention,0.474,Medium,2024-03
+C00357,Mid-tier,Paid Social,2026-02-20,131,1,86.71,86.71,40,3,0,0,3,1,2,6,Needs Attention,0.43,Medium,2026-02
+C00358,Budget,Email,2026-01-23,159,1,26.12,26.12,56,4,0,0,3,1,1,5,Needs Attention,0.445,Medium,2026-01
+C00359,Budget,Paid Social,2024-09-17,652,2,51.76,25.88,225,2,1,1,1,1,1,3,Lost / Churned,0.74,High,2024-09
+C00360,Budget,Email,2024-06-18,743,11,429.5,39.05,46,0,0,0,3,5,4,12,Needs Attention,0.086,Low,2024-06
+C00361,Budget,Paid Social,2024-03-01,852,9,370.97,41.22,54,0,0,0,3,5,4,12,Needs Attention,0.093,Low,2024-03
+C00362,Budget,Referral,2025-09-10,294,1,32.5,32.5,93,3,0,1,2,1,1,4,Lost / Churned,0.656,High,2025-09
+C00363,Premium,Referral,2024-04-12,810,13,1655.86,127.37,19,1,0,0,4,5,5,14,Champions,0.045,Low,2024-04
+C00364,Mid-tier,Organic Search,2024-05-10,782,10,839.9,83.99,15,3,0,0,5,5,5,15,Champions,0.061,Low,2024-05
+C00365,Mid-tier,Referral,2025-01-21,526,4,411.04,102.76,73,2,0,0,2,3,4,9,Needs Attention,0.492,Medium,2025-01
+C00366,Budget,Referral,2025-01-24,523,9,307.23,34.14,31,0,0,0,4,5,4,13,Champions,0.099,Low,2025-01
+C00367,Budget,Direct,2025-05-04,423,2,68.54,34.27,126,0,0,1,1,1,2,4,Lost / Churned,0.562,Medium,2025-05
+C00368,Budget,Paid Social,2025-05-14,413,2,87.19,43.59,30,3,0,0,4,1,2,7,New / Low Engagement,0.625,High,2025-05
+C00369,Mid-tier,Referral,2024-10-16,623,3,307.53,102.51,96,3,0,1,2,2,4,8,Lost / Churned,0.649,High,2024-10
+C00370,Budget,Paid Social,2024-08-02,698,3,84.26,28.09,69,2,1,0,2,2,2,6,Lost / Churned,0.737,High,2024-08
+C00371,Budget,Organic Search,2024-04-30,792,6,291.92,48.65,22,1,0,0,4,4,4,12,Champions,0.507,Medium,2024-04
+C00372,Budget,Organic Search,2024-05-04,788,6,194.4,32.4,36,1,1,0,4,4,3,11,Loyal Customers,0.497,Medium,2024-05
+C00373,Mid-tier,Direct,2025-05-15,412,3,116.77,38.92,65,1,0,0,2,2,2,6,Lost / Churned,0.512,Medium,2025-05
+C00374,Budget,Paid Social,2025-08-11,324,1,22.34,22.34,94,1,0,1,2,1,1,4,Lost / Churned,0.723,High,2025-08
+C00375,Budget,Organic Search,2024-09-11,658,5,133.82,26.76,88,1,0,0,2,3,3,8,Needs Attention,0.56,Medium,2024-09
+C00376,Mid-tier,Paid Social,2025-08-28,307,4,343.11,85.78,47,1,1,0,3,3,4,10,Needs Attention,0.392,Medium,2025-08
+C00377,Mid-tier,Paid Social,2026-01-01,181,1,96.5,96.5,97,3,0,1,2,1,2,5,Lost / Churned,0.594,Medium,2026-01
+C00378,Premium,Paid Social,2024-03-20,833,15,2724.02,181.6,39,2,0,0,4,5,5,14,Champions,0.072,Low,2024-03
+C00379,Mid-tier,Referral,2025-12-25,188,2,193.71,96.85,48,1,0,0,3,1,3,7,Needs Attention,0.337,Medium,2025-12
+C00380,Mid-tier,Referral,2025-10-12,262,1,122.02,122.02,127,1,1,1,1,1,2,4,Lost / Churned,0.65,High,2025-10
+C00381,Budget,Referral,2025-07-21,345,2,94.1,47.05,105,0,0,1,1,1,2,4,Lost / Churned,0.512,Medium,2025-07
+C00382,Budget,Direct,2024-07-13,718,3,132.01,44.0,202,2,0,1,1,2,2,5,Lost / Churned,0.704,High,2024-07
+C00383,Budget,Referral,2024-05-16,776,6,229.96,38.33,19,1,0,0,4,4,3,11,Loyal Customers,0.524,Medium,2024-05
+C00384,Mid-tier,Organic Search,2024-12-30,548,6,280.49,46.75,101,0,1,1,1,4,4,9,At Risk (High Value),0.499,Medium,2024-12
+C00385,Mid-tier,Referral,2024-04-21,801,7,827.71,118.24,81,1,1,0,2,4,5,11,At Risk (High Value),0.193,Low,2024-04
+C00386,Mid-tier,Email,2025-05-28,399,2,186.72,93.36,49,3,1,0,3,1,3,7,Needs Attention,0.381,Medium,2025-05
+C00387,Mid-tier,Email,2025-09-03,301,5,498.75,99.75,16,0,0,0,5,3,4,12,Loyal Customers,0.104,Low,2025-09
+C00388,Mid-tier,Paid Social,2025-08-28,307,7,559.19,79.88,7,0,0,0,5,4,4,13,Champions,0.034,Low,2025-08
+C00389,Budget,Organic Search,2024-07-05,726,6,99.84,16.64,8,2,1,0,5,4,2,11,Loyal Customers,0.577,Medium,2024-07
+C00390,Mid-tier,Paid Social,2025-08-21,314,1,93.65,93.65,141,0,0,1,1,1,2,4,Lost / Churned,0.663,High,2025-08
+C00391,Budget,Email,2024-04-11,811,9,154.58,17.18,30,0,0,0,4,5,3,12,Loyal Customers,0.07,Low,2024-04
+C00392,Mid-tier,Email,2025-12-02,211,3,232.17,77.39,41,0,0,0,3,2,3,8,Needs Attention,0.158,Low,2025-12
+C00393,Mid-tier,Email,2025-05-30,397,4,390.95,97.74,105,0,1,1,1,3,4,8,Needs Attention,0.191,Low,2025-05
+C00394,Premium,Paid Social,2025-07-01,365,5,774.86,154.97,58,1,0,0,3,3,5,11,Needs Attention,0.116,Low,2025-07
+C00395,Mid-tier,Direct,2024-04-18,804,5,432.19,86.44,29,4,1,0,4,3,4,11,Loyal Customers,0.597,Medium,2024-04
+C00396,Budget,Paid Social,2024-06-29,732,3,52.23,17.41,163,2,0,1,1,2,1,4,Lost / Churned,0.797,High,2024-06
+C00397,Budget,Direct,2024-05-20,772,2,74.6,37.3,102,1,0,1,1,1,2,4,Lost / Churned,0.764,High,2024-05
+C00398,Premium,Direct,2024-01-14,899,25,6847.91,273.92,18,2,0,0,5,5,5,15,Champions,0.055,Low,2024-01
+C00399,Budget,Organic Search,2024-11-26,582,5,231.13,46.23,87,0,1,0,2,3,3,8,Needs Attention,0.379,Medium,2024-11
+C00400,Budget,Direct,2026-03-06,117,0,0.0,0.0,117,2,1,1,1,1,1,3,Lost / Churned,0.989,High,2026-03
+C00401,Budget,Direct,2025-04-30,427,2,111.86,55.93,87,0,1,0,2,1,2,5,Lost / Churned,0.443,Medium,2025-04
+C00402,Premium,Paid Social,2024-08-03,697,30,8354.39,278.48,1,0,0,0,5,5,5,15,Champions,0.038,Low,2024-08
+C00403,Premium,Direct,2024-02-15,867,12,2594.9,216.24,67,0,1,0,2,5,5,12,At Risk (High Value),0.022,Low,2024-02
+C00404,Mid-tier,Referral,2025-04-03,454,8,827.31,103.41,11,0,0,0,5,4,5,14,Champions,0.013,Low,2025-04
+C00405,Budget,Organic Search,2024-07-02,729,3,122.38,40.79,74,4,0,0,2,2,2,6,Lost / Churned,0.686,High,2024-07
+C00406,Budget,Referral,2025-06-08,388,4,196.31,49.08,50,0,0,0,3,3,3,9,Needs Attention,0.269,Low,2025-06
+C00407,Mid-tier,Organic Search,2024-08-16,684,13,911.52,70.12,28,0,0,0,4,5,5,14,Champions,0.028,Low,2024-08
+C00408,Premium,Email,2025-03-05,483,4,831.39,207.85,85,0,0,0,2,3,5,10,Needs Attention,0.156,Low,2025-03
+C00409,Mid-tier,Direct,2026-03-12,111,0,0.0,0.0,111,2,0,1,1,1,1,3,Lost / Churned,0.979,High,2026-03
+C00410,Mid-tier,Referral,2024-01-15,898,6,345.69,57.62,106,0,0,1,1,4,4,9,At Risk (High Value),0.604,High,2024-01
+C00411,Premium,Direct,2024-01-15,898,20,3881.73,194.09,18,0,1,0,5,5,5,15,Champions,0.027,Low,2024-01
+C00412,Budget,Email,2025-11-20,223,0,0.0,0.0,223,1,1,1,1,1,1,3,Lost / Churned,0.956,High,2025-11
+C00413,Mid-tier,Direct,2024-11-21,587,2,150.63,75.31,195,4,1,1,1,1,3,5,Lost / Churned,0.574,Medium,2024-11
+C00414,Budget,Paid Social,2025-02-16,500,2,96.1,48.05,171,1,1,1,1,1,2,4,Lost / Churned,0.685,High,2025-02
+C00415,Budget,Referral,2024-07-27,704,5,81.05,16.21,27,0,0,0,4,3,2,9,Loyal Customers,0.571,Medium,2024-07
+C00416,Mid-tier,Email,2026-02-27,124,0,0.0,0.0,124,0,1,1,1,1,1,3,Lost / Churned,0.956,High,2026-02
+C00417,Premium,Organic Search,2025-04-15,442,6,1867.54,311.26,66,0,1,0,2,4,5,11,At Risk (High Value),0.168,Low,2025-04
+C00418,Mid-tier,Direct,2024-02-02,880,17,936.02,55.06,50,0,0,0,3,5,5,13,Needs Attention,0.023,Low,2024-02
+C00419,Budget,Organic Search,2025-04-05,452,6,107.06,17.84,19,1,0,0,4,4,2,10,Loyal Customers,0.487,Medium,2025-04
+C00420,Budget,Direct,2026-03-25,98,1,26.93,26.93,27,0,1,0,4,1,1,6,New / Low Engagement,0.361,Medium,2026-03
+C00421,Premium,Organic Search,2025-08-10,325,5,1395.2,279.04,65,2,1,0,2,3,5,10,Needs Attention,0.202,Low,2025-08
+C00422,Premium,Referral,2024-05-14,778,6,1681.45,280.24,123,3,0,1,1,4,5,10,At Risk (High Value),0.721,High,2024-05
+C00423,Budget,Referral,2025-09-24,280,1,21.82,21.82,74,3,1,0,2,1,1,4,Lost / Churned,0.571,Medium,2025-09
+C00424,Budget,Referral,2025-07-04,362,2,113.71,56.85,11,3,1,0,5,1,2,8,New / Low Engagement,0.479,Medium,2025-07
+C00425,Budget,Paid Social,2025-08-20,315,2,59.21,29.61,11,3,0,0,5,1,1,7,New / Low Engagement,0.61,High,2025-08
+C00426,Mid-tier,Referral,2024-11-25,583,9,861.6,95.73,68,0,0,0,2,5,5,12,At Risk (High Value),0.007,Low,2024-11
+C00427,Budget,Referral,2025-01-29,518,1,36.06,36.06,313,1,0,1,1,1,1,3,Lost / Churned,0.719,High,2025-01
+C00428,Mid-tier,Organic Search,2024-05-30,762,15,1159.97,77.33,10,0,1,0,5,5,5,15,Champions,0.051,Low,2024-05
+C00429,Budget,Paid Social,2024-12-21,557,2,84.25,42.12,21,0,1,0,4,1,2,7,New / Low Engagement,0.672,High,2024-12
+C00430,Mid-tier,Paid Social,2024-07-10,721,7,552.57,78.94,14,4,0,0,5,4,4,13,Champions,0.248,Low,2024-07
+C00431,Budget,Referral,2025-04-08,449,4,143.36,35.84,17,1,0,0,5,3,3,11,Loyal Customers,0.464,Medium,2025-04
+C00432,Budget,Email,2024-08-13,687,5,219.63,43.93,69,1,1,0,2,3,3,8,Needs Attention,0.456,Medium,2024-08
+C00433,Mid-tier,Referral,2025-02-04,512,4,373.49,93.37,59,0,1,0,3,3,4,10,Needs Attention,0.403,Medium,2025-02
+C00434,Premium,Direct,2025-07-25,341,6,1348.86,224.81,26,0,0,0,4,4,5,13,Champions,0.069,Low,2025-07
+C00435,Mid-tier,Email,2025-08-22,313,4,422.11,105.53,63,0,0,0,2,3,4,9,Needs Attention,0.134,Low,2025-08
+C00436,Budget,Paid Social,2024-09-13,656,5,105.93,21.19,55,0,1,0,3,3,2,8,Needs Attention,0.603,High,2024-09
+C00437,Budget,Direct,2024-01-28,885,8,370.08,46.26,4,2,0,0,5,4,4,13,Champions,0.288,Low,2024-01
+C00438,Mid-tier,Direct,2026-01-27,155,1,121.51,121.51,97,1,0,1,2,1,2,5,Lost / Churned,0.563,Medium,2026-01
+C00439,Budget,Referral,2026-01-06,176,1,50.15,50.15,100,1,0,1,1,1,1,3,Lost / Churned,0.567,Medium,2026-01
+C00440,Budget,Organic Search,2025-04-30,427,5,83.25,16.65,26,0,0,0,4,3,2,9,Loyal Customers,0.502,Medium,2025-04
+C00441,Mid-tier,Direct,2024-07-24,707,8,548.64,68.58,52,2,0,0,3,4,4,11,Needs Attention,0.102,Low,2024-07
+C00442,Premium,Direct,2024-08-03,697,12,2280.9,190.07,16,0,1,0,5,5,5,15,Champions,0.032,Low,2024-08
+C00443,Premium,Paid Social,2024-04-17,805,16,4670.8,291.93,9,3,0,0,5,5,5,15,Champions,0.114,Low,2024-04
+C00444,Premium,Paid Social,2026-03-31,92,0,0.0,0.0,92,0,1,1,2,1,1,4,Lost / Churned,0.961,High,2026-03
+C00445,Budget,Organic Search,2025-05-25,402,2,47.93,23.96,123,0,1,1,1,1,1,3,Lost / Churned,0.662,High,2025-05
+C00446,Budget,Direct,2024-09-04,665,1,31.57,31.57,351,1,0,1,1,1,1,3,Lost / Churned,0.78,High,2024-09
+C00447,Premium,Organic Search,2024-02-03,879,14,2432.06,173.72,6,0,0,0,5,5,5,15,Champions,0.023,Low,2024-02
+C00448,Mid-tier,Direct,2024-05-21,771,14,728.51,52.04,8,1,0,0,5,5,5,15,Champions,0.048,Low,2024-05
+C00449,Premium,Referral,2025-12-15,198,6,1378.27,229.71,14,0,0,0,5,4,5,14,Champions,0.106,Low,2025-12
+C00450,Budget,Referral,2025-08-25,310,2,57.33,28.66,36,0,1,0,4,1,1,6,New / Low Engagement,0.573,Medium,2025-08
+C00451,Budget,Organic Search,2025-11-07,236,1,32.51,32.51,74,0,1,0,2,1,1,4,Lost / Churned,0.525,Medium,2025-11
+C00452,Mid-tier,Organic Search,2024-12-15,563,4,457.61,114.4,100,3,0,1,1,3,4,8,Needs Attention,0.511,Medium,2024-12
+C00453,Budget,Email,2025-04-23,434,2,62.3,31.15,40,0,1,0,3,1,1,5,Needs Attention,0.571,Medium,2025-04
+C00454,Mid-tier,Referral,2024-10-02,637,2,170.02,85.01,131,3,0,1,1,1,3,5,Lost / Churned,0.633,High,2024-10
+C00455,Budget,Referral,2025-05-06,421,1,37.07,37.07,129,1,0,1,1,1,1,3,Lost / Churned,0.691,High,2025-05
+C00456,Budget,Referral,2024-09-22,647,6,220.68,36.78,57,1,1,0,3,4,3,10,Needs Attention,0.46,Medium,2024-09
+C00457,Budget,Email,2024-04-25,797,12,377.35,31.45,61,0,0,0,2,5,4,11,At Risk (High Value),0.052,Low,2024-04
+C00458,Premium,Direct,2026-01-21,161,1,202.15,202.15,33,3,0,0,4,1,3,8,New / Low Engagement,0.194,Low,2026-01
+C00459,Budget,Direct,2024-10-27,612,6,287.33,47.89,34,2,0,0,4,4,4,12,Champions,0.445,Medium,2024-10
+C00460,Budget,Email,2025-11-21,222,2,69.56,34.78,74,0,1,0,2,1,2,5,Lost / Churned,0.397,Medium,2025-11
+C00461,Premium,Organic Search,2024-06-19,742,20,2982.96,149.15,37,1,0,0,4,5,5,14,Champions,0.04,Low,2024-06
+C00462,Budget,Paid Social,2025-03-16,472,3,89.82,29.94,52,1,1,0,3,2,2,7,Needs Attention,0.662,High,2025-03
+C00463,Budget,Paid Social,2025-07-19,347,3,156.41,52.14,81,0,0,0,2,2,3,7,Lost / Churned,0.302,Medium,2025-07
+C00464,Budget,Paid Social,2025-04-09,448,3,80.11,26.7,75,2,0,0,2,2,2,6,Lost / Churned,0.626,High,2025-04
+C00465,Mid-tier,Referral,2024-06-09,752,11,984.12,89.47,43,1,0,0,3,5,5,13,Needs Attention,0.026,Low,2024-06
+C00466,Budget,Paid Social,2024-02-09,873,11,319.89,29.08,32,0,0,0,4,5,4,13,Champions,0.093,Low,2024-02
+C00467,Budget,Email,2024-03-03,850,7,235.12,33.59,50,2,0,0,3,4,3,10,Needs Attention,0.193,Low,2024-03
+C00468,Budget,Referral,2024-12-27,551,4,168.62,42.16,28,2,0,0,4,3,3,10,Loyal Customers,0.493,Medium,2024-12
+C00469,Budget,Organic Search,2026-02-12,139,1,37.2,37.2,29,0,0,0,4,1,1,6,New / Low Engagement,0.32,Medium,2026-02
+C00470,Budget,Organic Search,2026-03-13,110,1,27.74,27.74,19,3,0,0,4,1,1,6,New / Low Engagement,0.38,Medium,2026-03
+C00471,Budget,Organic Search,2026-01-30,152,1,44.86,44.86,88,0,0,0,2,1,1,4,Lost / Churned,0.332,Medium,2026-01
+C00472,Budget,Organic Search,2024-11-05,603,8,200.39,25.05,31,0,0,0,4,4,3,11,Loyal Customers,0.079,Low,2024-11
+C00473,Mid-tier,Organic Search,2024-04-07,815,6,509.24,84.87,18,4,0,0,5,4,4,13,Champions,0.45,Medium,2024-04
+C00474,Mid-tier,Email,2025-07-12,354,6,488.94,81.49,30,0,0,0,4,4,4,12,Champions,0.11,Low,2025-07
+C00475,Mid-tier,Paid Social,2026-02-05,146,1,134.02,134.02,54,0,1,0,3,1,3,7,Needs Attention,0.304,Medium,2026-02
+C00476,Mid-tier,Referral,2025-07-31,335,4,376.6,94.15,17,1,1,0,5,3,4,12,Loyal Customers,0.395,Medium,2025-07
+C00477,Budget,Paid Social,2025-04-26,431,2,34.84,17.42,104,0,1,1,1,1,1,3,Lost / Churned,0.762,High,2025-04
+C00478,Mid-tier,Paid Social,2024-12-19,559,7,608.2,86.89,28,0,0,0,4,4,4,12,Champions,0.045,Low,2024-12
+C00479,Premium,Direct,2025-11-15,228,6,1899.09,316.52,16,0,1,0,5,4,5,14,Champions,0.082,Low,2025-11
+C00480,Budget,Direct,2024-11-20,588,2,69.29,34.64,123,3,0,1,1,1,2,4,Lost / Churned,0.664,High,2024-11
+C00481,Mid-tier,Email,2025-10-29,245,5,308.43,61.69,11,0,0,0,5,3,4,12,Loyal Customers,0.142,Low,2025-10
+C00482,Premium,Referral,2025-05-29,398,7,2278.76,325.54,22,0,1,0,4,4,5,13,Champions,0.09,Low,2025-05
+C00483,Mid-tier,Paid Social,2024-03-25,828,4,318.67,79.67,133,0,0,1,1,3,4,8,Needs Attention,0.602,High,2024-03
+C00484,Budget,Organic Search,2025-11-11,232,1,32.79,32.79,29,2,1,0,4,1,1,6,New / Low Engagement,0.546,Medium,2025-11
+C00485,Budget,Direct,2024-07-22,709,7,264.82,37.83,129,1,0,1,1,4,4,9,At Risk (High Value),0.384,Medium,2024-07
+C00486,Premium,Referral,2025-11-28,215,2,531.3,265.65,71,0,0,0,2,1,4,7,Lost / Churned,0.082,Low,2025-11
+C00487,Budget,Paid Social,2024-06-30,731,6,300.1,50.02,106,1,1,1,1,4,4,9,At Risk (High Value),0.569,Medium,2024-06
+C00488,Mid-tier,Referral,2024-04-02,820,13,962.29,74.02,12,0,1,0,5,5,5,15,Champions,0.024,Low,2024-04
+C00489,Premium,Direct,2024-04-20,802,4,899.87,224.97,138,4,0,1,1,3,5,9,Needs Attention,0.698,High,2024-04
+C00490,Budget,Paid Social,2026-03-31,92,1,23.23,23.23,21,1,0,0,4,1,1,6,New / Low Engagement,0.435,Medium,2026-03
+C00491,Budget,Organic Search,2026-01-11,171,1,23.0,23.0,19,3,0,0,4,1,1,6,New / Low Engagement,0.486,Medium,2026-01
+C00492,Budget,Email,2025-11-15,228,2,70.54,35.27,60,0,0,0,3,1,2,6,Needs Attention,0.377,Medium,2025-11
+C00493,Budget,Email,2025-06-30,366,2,39.24,19.62,107,2,0,1,1,1,1,3,Lost / Churned,0.734,High,2025-06
+C00494,Mid-tier,Organic Search,2025-10-23,251,1,49.52,49.52,116,0,1,1,1,1,1,3,Lost / Churned,0.641,High,2025-10
+C00495,Budget,Email,2024-02-05,877,8,195.44,24.43,54,0,0,0,3,4,3,10,Needs Attention,0.07,Low,2024-02
+C00496,Mid-tier,Referral,2025-07-01,365,8,839.93,104.99,3,0,0,0,5,4,5,14,Champions,0.009,Low,2025-07
+C00497,Budget,Referral,2025-03-03,485,5,81.47,16.29,9,1,0,0,5,3,2,10,Loyal Customers,0.541,Medium,2025-03
+C00498,Mid-tier,Organic Search,2024-03-19,834,15,1036.69,69.11,41,1,0,0,3,5,5,13,Needs Attention,0.066,Low,2024-03
+C00499,Premium,Referral,2024-04-09,813,26,4465.34,171.74,18,0,1,0,5,5,5,15,Champions,0.015,Low,2024-04
+C00500,Premium,Paid Social,2024-06-30,731,17,3329.27,195.84,13,3,0,0,5,5,5,15,Champions,0.089,Low,2024-06
+C00501,Premium,Paid Social,2025-04-18,439,10,2629.5,262.95,21,2,0,0,4,5,5,14,Champions,0.057,Low,2025-04
+C00502,Budget,Paid Social,2025-01-10,537,4,124.25,31.06,7,3,0,0,5,3,2,10,Loyal Customers,0.547,Medium,2025-01
+C00503,Budget,Organic Search,2026-02-18,133,1,17.56,17.56,33,0,0,0,4,1,1,6,New / Low Engagement,0.346,Medium,2026-02
+C00504,Mid-tier,Email,2025-12-31,182,1,71.31,71.31,68,2,0,0,2,1,2,5,Lost / Churned,0.459,Medium,2025-12
+C00505,Premium,Direct,2024-11-06,602,24,3498.02,145.75,1,0,0,0,5,5,5,15,Champions,0.021,Low,2024-11
+C00506,Budget,Direct,2026-02-18,133,1,27.17,27.17,15,1,0,0,5,1,1,7,New / Low Engagement,0.407,Medium,2026-02
+C00507,Budget,Organic Search,2025-07-09,357,2,66.68,33.34,34,0,1,0,4,1,2,7,New / Low Engagement,0.586,Medium,2025-07
+C00508,Budget,Organic Search,2024-09-14,655,4,162.19,40.55,99,1,1,1,2,3,3,8,Needs Attention,0.671,High,2024-09
+C00509,Budget,Direct,2025-04-26,431,2,52.8,26.4,1,2,0,0,5,1,1,7,New / Low Engagement,0.667,High,2025-04
+C00510,Budget,Direct,2024-11-08,600,5,128.56,25.71,0,0,1,0,5,3,2,10,Loyal Customers,0.491,Medium,2024-11
+C00511,Premium,Email,2024-11-06,602,11,2091.23,190.11,46,2,0,0,3,5,5,13,Needs Attention,0.055,Low,2024-11
+C00512,Premium,Organic Search,2026-03-10,113,1,226.47,226.47,27,3,0,0,4,1,3,8,New / Low Engagement,0.212,Low,2026-03
+C00513,Budget,Direct,2025-01-13,534,2,65.45,32.73,44,1,0,0,3,1,2,6,Needs Attention,0.661,High,2025-01
+C00514,Budget,Paid Social,2024-12-01,577,6,224.64,37.44,28,0,0,0,4,4,3,11,Loyal Customers,0.349,Medium,2024-12
+C00515,Mid-tier,Organic Search,2024-05-23,769,5,292.09,58.42,118,0,0,1,1,3,4,8,Needs Attention,0.598,Medium,2024-05
+C00516,Premium,Organic Search,2025-06-28,368,5,704.1,140.82,13,3,0,0,5,3,4,12,Loyal Customers,0.187,Low,2025-06
+C00517,Mid-tier,Email,2024-01-22,891,6,438.5,73.08,102,1,0,1,1,4,4,9,At Risk (High Value),0.645,High,2024-01
+C00518,Premium,Organic Search,2026-03-09,114,3,328.78,109.59,9,0,0,0,5,2,4,11,New / Low Engagement,0.089,Low,2026-03
+C00519,Premium,Organic Search,2025-03-30,458,7,1990.59,284.37,9,0,1,0,5,4,5,14,Champions,0.075,Low,2025-03
+C00520,Budget,Organic Search,2025-04-12,445,2,34.23,17.12,100,1,0,1,1,1,1,3,Lost / Churned,0.72,High,2025-04
+C00521,Mid-tier,Email,2025-04-27,430,2,75.18,37.59,11,2,0,0,5,1,2,8,New / Low Engagement,0.575,Medium,2025-04
+C00522,Budget,Direct,2026-04-01,91,1,17.51,17.51,2,0,0,0,5,1,1,7,New / Low Engagement,0.348,Medium,2026-04
+C00523,Mid-tier,Paid Social,2025-01-08,539,13,1398.09,107.55,22,0,0,0,4,5,5,14,Champions,0.015,Low,2025-01
+C00524,Mid-tier,Direct,2024-07-19,712,5,299.42,59.88,4,3,1,0,5,3,4,12,Loyal Customers,0.628,High,2024-07
+C00525,Budget,Email,2025-01-18,529,2,50.29,25.14,2,4,1,0,5,1,1,7,New / Low Engagement,0.625,High,2025-01
+C00526,Mid-tier,Paid Social,2025-02-10,506,3,191.55,63.85,117,1,1,1,1,2,3,6,Lost / Churned,0.57,Medium,2025-02
+C00527,Mid-tier,Referral,2024-12-11,567,12,1361.09,113.42,17,0,0,0,5,5,5,15,Champions,0.008,Low,2024-12
+C00528,Mid-tier,Organic Search,2026-03-30,93,0,0.0,0.0,93,2,0,1,2,1,1,4,Lost / Churned,0.971,High,2026-03
+C00529,Mid-tier,Direct,2024-08-19,681,9,949.07,105.45,37,0,0,0,4,5,5,14,Champions,0.018,Low,2024-08
+C00530,Budget,Email,2025-02-04,512,5,160.97,32.19,42,0,1,0,3,3,3,9,Needs Attention,0.301,Medium,2025-02
+C00531,Budget,Email,2024-11-01,607,4,164.86,41.21,32,1,1,0,4,3,3,10,Loyal Customers,0.402,Medium,2024-11
+C00532,Budget,Organic Search,2024-03-31,822,7,368.82,52.69,2,1,0,0,5,4,4,13,Champions,0.373,Medium,2024-03
+C00533,Budget,Email,2025-07-28,338,2,62.36,31.18,114,1,0,1,1,1,1,3,Lost / Churned,0.641,High,2025-07
+C00534,Budget,Direct,2025-11-19,224,0,0.0,0.0,224,3,0,1,1,1,1,3,Lost / Churned,0.976,High,2025-11
+C00535,Budget,Email,2025-08-10,325,5,240.08,48.02,56,0,0,0,3,3,3,9,Needs Attention,0.168,Low,2025-08
+C00536,Budget,Email,2026-03-13,110,0,0.0,0.0,110,4,1,1,1,1,1,3,Lost / Churned,0.986,High,2026-03
+C00537,Mid-tier,Direct,2025-10-25,249,4,269.99,67.5,42,0,0,0,3,3,4,10,Needs Attention,0.252,Low,2025-10
+C00538,Budget,Email,2024-07-26,705,8,199.67,24.96,21,0,0,0,4,4,3,11,Loyal Customers,0.068,Low,2024-07
+C00539,Budget,Referral,2025-09-20,284,1,37.47,37.47,72,4,0,0,2,1,1,4,Lost / Churned,0.587,Medium,2025-09
+C00540,Budget,Paid Social,2024-09-08,661,2,94.49,47.25,163,3,1,1,1,1,2,4,Lost / Churned,0.765,High,2024-09
+C00541,Budget,Paid Social,2025-06-15,381,2,75.96,37.98,19,3,0,0,4,1,2,7,New / Low Engagement,0.617,High,2025-06
+C00542,Budget,Paid Social,2024-11-25,583,1,50.96,50.96,237,0,0,1,1,1,1,3,Lost / Churned,0.709,High,2024-11
+C00543,Mid-tier,Organic Search,2025-09-10,294,4,255.74,63.94,26,2,0,0,4,3,3,10,Loyal Customers,0.369,Medium,2025-09
+C00544,Budget,Paid Social,2024-03-06,847,7,265.39,37.91,87,2,0,0,2,4,4,10,At Risk (High Value),0.386,Medium,2024-03
+C00545,Budget,Referral,2025-08-24,311,1,16.25,16.25,139,1,0,1,1,1,1,3,Lost / Churned,0.645,High,2025-08
+C00546,Premium,Paid Social,2024-01-31,882,18,4416.76,245.38,25,0,1,0,4,5,5,14,Champions,0.049,Low,2024-01
+C00547,Mid-tier,Email,2024-02-01,881,3,252.08,84.03,198,3,0,1,1,2,3,6,Lost / Churned,0.645,High,2024-02
+C00548,Premium,Referral,2025-04-10,447,5,1723.35,344.67,94,0,0,1,2,3,5,10,Needs Attention,0.617,High,2025-04
+C00549,Mid-tier,Direct,2024-04-03,819,13,1131.29,87.02,23,1,0,0,4,5,5,14,Champions,0.053,Low,2024-04
+C00550,Mid-tier,Paid Social,2025-06-04,392,2,155.16,77.58,8,3,1,0,5,1,3,9,New / Low Engagement,0.484,Medium,2025-06
+C00551,Budget,Email,2024-07-29,702,11,515.76,46.89,33,0,0,0,4,5,4,13,Champions,0.033,Low,2024-07
+C00552,Mid-tier,Email,2024-05-11,781,10,929.47,92.95,27,1,1,0,4,5,5,14,Champions,0.039,Low,2024-05
+C00553,Mid-tier,Email,2026-01-26,156,3,158.64,52.88,23,0,0,0,4,2,3,9,New / Low Engagement,0.171,Low,2026-01
+C00554,Budget,Organic Search,2025-02-04,512,2,51.57,25.79,113,1,1,1,1,1,1,3,Lost / Churned,0.677,High,2025-02
+C00555,Budget,Paid Social,2024-05-26,766,7,223.0,31.86,24,0,1,0,4,4,3,11,Loyal Customers,0.164,Low,2024-05
+C00556,Mid-tier,Referral,2025-12-03,210,2,231.36,115.68,45,2,0,0,3,1,3,7,Needs Attention,0.333,Medium,2025-12
+C00557,Budget,Paid Social,2024-10-20,619,4,142.3,35.58,113,4,0,1,1,3,3,7,Needs Attention,0.584,Medium,2024-10
+C00558,Budget,Email,2025-04-16,441,5,218.54,43.71,67,0,0,0,2,3,3,8,Needs Attention,0.227,Low,2025-04
+C00559,Budget,Email,2024-05-24,768,7,230.21,32.89,28,1,0,0,4,4,3,11,Loyal Customers,0.196,Low,2024-05
+C00560,Budget,Email,2024-11-20,588,4,113.96,28.49,58,0,0,0,3,3,2,8,Needs Attention,0.322,Medium,2024-11
+C00561,Budget,Referral,2024-07-26,705,5,221.28,44.26,4,0,1,0,5,3,3,11,Loyal Customers,0.496,Medium,2024-07
+C00562,Mid-tier,Email,2025-12-17,196,2,215.44,107.72,29,3,0,0,4,1,3,8,New / Low Engagement,0.259,Low,2025-12
+C00563,Mid-tier,Direct,2025-12-05,208,3,339.89,113.3,5,1,0,0,5,2,4,11,New / Low Engagement,0.329,Medium,2025-12
+C00564,Mid-tier,Paid Social,2024-04-23,799,6,727.83,121.31,120,2,0,1,1,4,5,10,At Risk (High Value),0.619,High,2024-04
+C00565,Budget,Paid Social,2025-12-18,195,1,24.7,24.7,27,1,1,0,4,1,1,6,New / Low Engagement,0.53,Medium,2025-12
+C00566,Budget,Direct,2024-01-11,902,16,571.22,35.7,23,0,0,0,4,5,4,13,Champions,0.066,Low,2024-01
+C00567,Premium,Organic Search,2024-07-09,722,14,1713.65,122.4,50,0,0,0,3,5,5,13,Needs Attention,0.026,Low,2024-07
+C00568,Mid-tier,Referral,2026-02-11,140,1,55.54,55.54,14,1,0,0,5,1,1,7,New / Low Engagement,0.403,Medium,2026-02
+C00569,Mid-tier,Organic Search,2026-02-01,150,1,121.85,121.85,60,2,0,0,3,1,2,6,Needs Attention,0.453,Medium,2026-02
+C00570,Mid-tier,Email,2025-01-01,546,7,677.87,96.84,30,1,0,0,4,4,4,12,Champions,0.095,Low,2025-01
+C00571,Budget,Email,2026-03-21,102,1,40.73,40.73,43,0,0,0,3,1,1,5,Needs Attention,0.337,Medium,2026-03
+C00572,Budget,Email,2024-06-11,750,3,70.29,23.43,89,1,1,0,2,2,2,6,Lost / Churned,0.674,High,2024-06
+C00573,Mid-tier,Paid Social,2024-08-28,672,10,893.96,89.4,64,0,0,0,2,5,5,12,At Risk (High Value),0.04,Low,2024-08
+C00574,Premium,Referral,2026-03-11,112,1,239.88,239.88,49,0,0,0,3,1,3,7,Needs Attention,0.125,Low,2026-03
+C00575,Budget,Organic Search,2025-01-28,519,6,253.49,42.25,6,0,0,0,5,4,3,12,Loyal Customers,0.306,Medium,2025-01
+C00576,Budget,Referral,2025-05-11,416,3,129.83,43.28,42,1,0,0,3,2,2,7,Needs Attention,0.491,Medium,2025-05
+C00577,Budget,Organic Search,2024-11-01,607,9,205.73,22.86,50,0,0,0,3,5,3,11,Needs Attention,0.074,Low,2024-11
+C00578,Budget,Referral,2025-09-19,285,4,137.19,34.3,22,0,0,0,4,3,3,10,Loyal Customers,0.318,Medium,2025-09
+C00579,Budget,Email,2024-12-17,561,5,203.84,40.77,52,1,0,0,3,3,3,9,Needs Attention,0.313,Medium,2024-12
+C00580,Budget,Paid Social,2026-02-15,136,0,0.0,0.0,136,3,0,1,1,1,1,3,Lost / Churned,0.986,High,2026-02
+C00581,Mid-tier,Organic Search,2025-06-06,390,4,430.61,107.65,65,2,0,0,2,3,4,9,Needs Attention,0.4,Medium,2025-06
+C00582,Mid-tier,Direct,2024-10-15,624,12,755.82,62.99,0,0,0,0,5,5,5,15,Champions,0.01,Low,2024-10
+C00583,Premium,Email,2026-01-07,175,1,154.93,154.93,86,1,1,0,2,1,3,6,Lost / Churned,0.217,Low,2026-01
+C00584,Budget,Direct,2024-04-19,803,6,252.18,42.03,1,1,0,0,5,4,3,12,Loyal Customers,0.521,Medium,2024-04
+C00585,Budget,Paid Social,2024-05-03,789,3,111.57,37.19,144,2,1,1,1,2,2,5,Lost / Churned,0.727,High,2024-05
+C00586,Budget,Paid Social,2024-08-08,692,6,101.63,16.94,34,0,0,0,4,4,2,10,Loyal Customers,0.535,Medium,2024-08
+C00587,Mid-tier,Email,2025-07-26,340,2,235.14,117.57,66,0,0,0,2,1,3,6,Lost / Churned,0.218,Low,2025-07
+C00588,Budget,Direct,2025-07-07,359,2,40.95,20.48,138,0,1,1,1,1,1,3,Lost / Churned,0.719,High,2025-07
+C00589,Budget,Email,2024-03-29,824,7,252.5,36.07,7,0,0,0,5,4,3,12,Loyal Customers,0.085,Low,2024-03
+C00590,Budget,Organic Search,2024-09-17,652,4,182.54,45.63,107,0,1,1,1,3,3,7,Needs Attention,0.536,Medium,2024-09
+C00591,Budget,Email,2024-06-08,753,5,177.55,35.51,59,0,1,0,3,3,3,9,Needs Attention,0.441,Medium,2024-06
+C00592,Mid-tier,Organic Search,2024-03-09,844,7,462.33,66.05,97,1,0,1,2,4,4,10,At Risk (High Value),0.529,Medium,2024-03
+C00593,Mid-tier,Referral,2025-12-02,211,5,416.62,83.32,30,0,0,0,4,3,4,11,Loyal Customers,0.178,Low,2025-12
+C00594,Budget,Email,2024-04-07,815,8,119.68,14.96,6,3,0,0,5,4,2,11,Loyal Customers,0.242,Low,2024-04
+C00595,Mid-tier,Paid Social,2026-03-02,121,2,137.65,68.83,0,0,0,0,5,1,3,9,New / Low Engagement,0.232,Low,2026-03
+C00596,Mid-tier,Direct,2025-07-30,336,4,189.18,47.3,8,2,0,0,5,3,3,11,Loyal Customers,0.356,Medium,2025-07
+C00597,Budget,Paid Social,2024-05-20,772,10,190.05,19.0,19,1,0,0,4,5,3,12,Loyal Customers,0.124,Low,2024-05
+C00598,Budget,Paid Social,2025-02-01,515,2,69.33,34.66,40,3,1,0,3,1,2,6,Needs Attention,0.665,High,2025-02
+C00599,Budget,Email,2025-10-02,272,2,63.46,31.73,77,0,1,0,2,1,2,5,Lost / Churned,0.533,Medium,2025-10
+C00600,Mid-tier,Paid Social,2026-02-05,146,0,0.0,0.0,146,4,0,1,1,1,1,3,Lost / Churned,0.98,High,2026-02
+C00601,Mid-tier,Paid Social,2025-09-05,299,4,317.18,79.3,66,0,0,0,2,3,4,9,Needs Attention,0.256,Low,2025-09
+C00602,Premium,Email,2025-06-07,389,5,938.23,187.65,4,3,0,0,5,3,5,13,Loyal Customers,0.182,Low,2025-06
+C00603,Budget,Referral,2024-09-02,667,8,253.89,31.74,37,0,0,0,4,4,3,11,Loyal Customers,0.124,Low,2024-09
+C00604,Budget,Email,2025-01-18,529,6,136.89,22.82,13,0,0,0,5,4,3,12,Loyal Customers,0.279,Low,2025-01
+C00605,Budget,Email,2025-10-05,269,1,42.36,42.36,113,1,0,1,1,1,1,3,Lost / Churned,0.691,High,2025-10
+C00606,Budget,Organic Search,2025-07-15,351,6,195.22,32.54,1,0,0,0,5,4,3,12,Loyal Customers,0.242,Low,2025-07
+C00607,Mid-tier,Paid Social,2025-01-27,520,3,161.96,53.99,60,4,1,0,3,2,3,8,Needs Attention,0.535,Medium,2025-01
+C00608,Premium,Referral,2024-04-19,803,15,1669.47,111.3,25,1,0,0,4,5,5,14,Champions,0.047,Low,2024-04
+C00609,Budget,Email,2024-01-21,892,3,86.04,28.68,267,3,1,1,1,2,2,5,Lost / Churned,0.794,High,2024-01
+C00610,Premium,Referral,2024-02-19,863,16,3929.67,245.6,42,3,1,0,3,5,5,13,Needs Attention,0.059,Low,2024-02
+C00611,Budget,Direct,2025-01-11,536,3,102.53,34.18,136,0,1,1,1,2,2,5,Lost / Churned,0.608,High,2025-01
+C00612,Budget,Direct,2026-01-13,169,0,0.0,0.0,169,4,0,1,1,1,1,3,Lost / Churned,0.981,High,2026-01
+C00613,Mid-tier,Email,2026-02-08,143,1,46.09,46.09,48,0,0,0,3,1,1,5,Needs Attention,0.31,Medium,2026-02
+C00614,Budget,Email,2025-01-26,521,3,92.4,30.8,16,0,1,0,5,2,2,9,New / Low Engagement,0.56,Medium,2025-01
+C00615,Budget,Paid Social,2025-03-25,463,3,77.62,25.87,107,2,0,1,1,2,2,5,Lost / Churned,0.643,High,2025-03
+C00616,Premium,Email,2024-03-20,833,20,4729.12,236.46,17,1,0,0,5,5,5,15,Champions,0.048,Low,2024-03
+C00617,Budget,Organic Search,2024-09-28,641,2,77.67,38.84,182,0,0,1,1,1,2,4,Lost / Churned,0.613,High,2024-09
+C00618,Budget,Email,2024-09-21,648,4,121.27,30.32,49,3,0,0,3,3,2,8,Needs Attention,0.481,Medium,2024-09
+C00619,Premium,Referral,2025-05-25,402,8,2638.12,329.76,10,0,0,0,5,4,5,14,Champions,0.104,Low,2025-05
+C00620,Mid-tier,Paid Social,2025-02-28,488,4,323.78,80.94,66,4,1,0,2,3,4,9,Needs Attention,0.523,Medium,2025-02
+C00621,Budget,Organic Search,2024-03-25,828,6,239.34,39.89,58,1,0,0,3,4,3,10,Needs Attention,0.495,Medium,2024-03
+C00622,Mid-tier,Organic Search,2025-09-21,283,2,88.02,44.01,34,2,0,0,4,1,2,7,New / Low Engagement,0.569,Medium,2025-09
+C00623,Budget,Direct,2024-09-23,646,4,88.52,22.13,142,1,0,1,1,3,2,6,Needs Attention,0.665,High,2024-09
+C00624,Budget,Referral,2025-11-13,230,1,19.4,19.4,38,0,1,0,4,1,1,6,New / Low Engagement,0.547,Medium,2025-11
+C00625,Budget,Organic Search,2024-10-16,623,6,238.49,39.75,41,1,0,0,3,4,3,10,Needs Attention,0.427,Medium,2024-10
+C00626,Budget,Referral,2025-04-05,452,2,45.66,22.83,116,4,0,1,1,1,1,3,Lost / Churned,0.609,High,2025-04
+C00627,Budget,Email,2024-12-08,570,5,92.32,18.46,80,0,0,0,2,3,2,7,Needs Attention,0.507,Medium,2024-12
+C00628,Mid-tier,Direct,2024-10-07,632,4,389.5,97.38,104,4,0,1,1,3,4,8,Needs Attention,0.625,High,2024-10
+C00629,Premium,Organic Search,2025-04-30,427,8,2099.19,262.4,43,1,0,0,3,4,5,12,Needs Attention,0.084,Low,2025-04
+C00630,Budget,Referral,2026-02-26,125,1,25.78,25.78,3,4,1,0,5,1,1,7,New / Low Engagement,0.381,Medium,2026-02
+C00631,Budget,Referral,2024-06-30,731,5,152.48,30.5,27,2,1,0,4,3,3,10,Loyal Customers,0.583,Medium,2024-06
+C00632,Mid-tier,Direct,2025-10-16,258,1,61.58,61.58,77,3,0,0,2,1,1,4,Lost / Churned,0.585,Medium,2025-10
+C00633,Budget,Email,2024-12-11,567,2,30.93,15.46,17,2,0,0,5,1,1,7,New / Low Engagement,0.713,High,2024-12
+C00634,Budget,Referral,2026-01-12,170,0,0.0,0.0,170,3,0,1,1,1,1,3,Lost / Churned,0.978,High,2026-01
+C00635,Budget,Paid Social,2025-06-18,378,4,169.64,42.41,55,1,0,0,3,3,3,9,Needs Attention,0.379,Medium,2025-06
+C00636,Premium,Paid Social,2025-11-03,240,4,1203.91,300.98,40,1,0,0,3,3,5,11,Needs Attention,0.087,Low,2025-11
+C00637,Premium,Organic Search,2024-05-17,775,7,2091.82,298.83,15,1,1,0,5,4,5,14,Champions,0.258,Low,2024-05
+C00638,Mid-tier,Organic Search,2025-06-27,369,2,149.74,74.87,23,2,0,0,4,1,3,8,New / Low Engagement,0.477,Medium,2025-06
+C00639,Budget,Organic Search,2024-04-07,815,5,245.53,49.11,35,0,1,0,4,3,3,10,Loyal Customers,0.498,Medium,2024-04
+C00640,Budget,Email,2026-02-09,142,0,0.0,0.0,142,3,1,1,1,1,1,3,Lost / Churned,0.978,High,2026-02
+C00641,Budget,Organic Search,2025-08-25,310,3,42.92,14.31,29,0,0,0,4,2,1,7,New / Low Engagement,0.538,Medium,2025-08
+C00642,Budget,Organic Search,2025-04-26,431,4,103.79,25.95,14,0,0,0,5,3,2,10,Loyal Customers,0.346,Medium,2025-04
+C00643,Mid-tier,Paid Social,2025-06-24,372,3,217.33,72.44,85,4,0,0,2,2,3,7,Lost / Churned,0.379,Medium,2025-06
+C00644,Mid-tier,Paid Social,2025-08-13,322,3,171.06,57.02,66,0,0,0,2,2,3,7,Lost / Churned,0.331,Medium,2025-08
+C00645,Mid-tier,Organic Search,2025-12-13,200,2,104.33,52.16,39,0,1,0,4,1,2,7,New / Low Engagement,0.384,Medium,2025-12
+C00646,Budget,Paid Social,2025-10-12,262,3,51.58,17.19,57,0,0,0,3,2,1,6,Needs Attention,0.508,Medium,2025-10
+C00647,Mid-tier,Paid Social,2025-02-27,489,7,391.41,55.92,54,0,1,0,3,4,4,11,Needs Attention,0.173,Low,2025-02
+C00648,Premium,Organic Search,2024-10-01,638,8,2349.21,293.65,29,2,1,0,4,4,5,13,Champions,0.262,Low,2024-10
+C00649,Budget,Paid Social,2024-07-10,721,4,74.81,18.7,148,2,1,1,1,3,2,6,Needs Attention,0.773,High,2024-07
+C00650,Budget,Paid Social,2025-06-29,367,1,19.9,19.9,95,4,1,1,2,1,1,4,Lost / Churned,0.746,High,2025-06
+C00651,Budget,Email,2025-07-01,365,3,131.44,43.81,88,2,0,0,2,2,2,6,Lost / Churned,0.417,Medium,2025-07
+C00652,Premium,Paid Social,2024-04-05,817,30,5681.09,189.37,5,0,0,0,5,5,5,15,Champions,0.041,Low,2024-04
+C00653,Budget,Paid Social,2026-01-21,161,1,29.75,29.75,24,0,1,0,4,1,1,6,New / Low Engagement,0.45,Medium,2026-01
+C00654,Mid-tier,Organic Search,2024-08-23,677,6,545.34,90.89,26,3,0,0,4,4,4,12,Champions,0.46,Medium,2024-08
+C00655,Budget,Paid Social,2024-02-15,867,8,247.9,30.99,77,0,0,0,2,4,3,9,At Risk (High Value),0.12,Low,2024-02
+C00656,Budget,Organic Search,2025-03-25,463,5,222.82,44.56,53,0,0,0,3,3,3,9,Needs Attention,0.321,Medium,2025-03
+C00657,Mid-tier,Organic Search,2024-06-03,758,9,537.18,59.69,58,1,0,0,3,5,4,12,Needs Attention,0.052,Low,2024-06
+C00658,Budget,Organic Search,2025-07-19,347,2,90.71,45.36,72,0,1,0,2,1,2,5,Lost / Churned,0.586,Medium,2025-07
+C00659,Premium,Direct,2024-07-08,723,17,2458.18,144.6,3,3,0,0,5,5,5,15,Champions,0.086,Low,2024-07
+C00660,Premium,Referral,2026-02-14,137,3,530.53,176.84,32,0,0,0,4,2,4,10,New / Low Engagement,0.075,Low,2026-02
+C00661,Mid-tier,Referral,2025-06-09,387,3,280.37,93.46,93,1,0,1,2,2,4,8,Lost / Churned,0.468,Medium,2025-06
+C00662,Mid-tier,Referral,2024-02-08,874,6,466.65,77.77,28,4,1,0,4,4,4,12,Champions,0.521,Medium,2024-02
+C00663,Mid-tier,Paid Social,2024-09-03,666,6,596.88,99.48,101,0,1,1,1,4,4,9,At Risk (High Value),0.573,Medium,2024-09
+C00664,Budget,Paid Social,2024-08-01,699,5,195.95,39.19,51,0,1,0,3,3,3,9,Needs Attention,0.528,Medium,2024-08
+C00665,Premium,Paid Social,2025-02-05,511,8,1471.53,183.94,40,0,1,0,3,4,5,12,Needs Attention,0.097,Low,2025-02
+C00666,Budget,Organic Search,2024-09-18,651,3,164.42,54.81,51,3,1,0,3,2,3,8,Needs Attention,0.63,High,2024-09
+C00667,Mid-tier,Organic Search,2025-06-15,381,4,358.73,89.68,58,0,0,0,3,3,4,10,Needs Attention,0.232,Low,2025-06
+C00668,Mid-tier,Organic Search,2024-06-28,733,10,1114.39,111.44,48,0,1,0,3,5,5,13,Needs Attention,0.036,Low,2024-06
+C00669,Mid-tier,Organic Search,2024-02-24,858,7,447.49,63.93,2,2,1,0,5,4,4,13,Champions,0.491,Medium,2024-02
+C00670,Mid-tier,Direct,2025-10-19,255,3,331.92,110.64,5,2,0,0,5,2,4,11,New / Low Engagement,0.346,Medium,2025-10
+C00671,Mid-tier,Referral,2024-01-22,891,10,1040.32,104.03,1,1,0,0,5,5,5,15,Champions,0.034,Low,2024-01
+C00672,Mid-tier,Referral,2025-10-27,247,2,167.89,83.94,46,0,0,0,3,1,3,7,Needs Attention,0.266,Low,2025-10
+C00673,Budget,Direct,2025-09-16,288,2,55.14,27.57,53,3,0,0,3,1,1,5,Needs Attention,0.551,Medium,2025-09
+C00674,Budget,Email,2025-10-07,267,2,42.02,21.01,25,0,0,0,4,1,1,6,New / Low Engagement,0.504,Medium,2025-10
+C00675,Premium,Organic Search,2024-09-14,655,12,3145.59,262.13,28,0,1,0,4,5,5,14,Champions,0.048,Low,2024-09
+C00676,Mid-tier,Direct,2025-03-29,459,7,728.76,104.11,45,0,0,0,3,4,5,12,Needs Attention,0.032,Low,2025-03
+C00677,Premium,Paid Social,2025-08-01,334,4,1122.0,280.5,19,2,1,0,4,3,5,12,Loyal Customers,0.155,Low,2025-08
+C00678,Premium,Organic Search,2025-04-23,434,18,3903.24,216.85,16,0,0,0,5,5,5,15,Champions,0.019,Low,2025-04
+C00679,Mid-tier,Paid Social,2024-04-14,808,7,636.55,90.94,62,4,0,0,2,4,4,10,At Risk (High Value),0.272,Low,2024-04
+C00680,Mid-tier,Direct,2026-01-06,176,1,112.52,112.52,91,4,1,1,2,1,2,5,Lost / Churned,0.571,Medium,2026-01
+C00681,Budget,Paid Social,2026-03-22,101,1,13.25,13.25,5,0,1,0,5,1,1,7,New / Low Engagement,0.473,Medium,2026-03
+C00682,Budget,Email,2025-11-26,217,2,67.42,33.71,57,2,0,0,3,1,2,6,Needs Attention,0.457,Medium,2025-11
+C00683,Budget,Direct,2024-05-22,770,3,85.88,28.63,260,1,0,1,1,2,2,5,Lost / Churned,0.75,High,2024-05
+C00684,Budget,Organic Search,2024-12-04,574,2,87.98,43.99,120,2,1,1,1,1,2,4,Lost / Churned,0.708,High,2024-12
+C00685,Budget,Direct,2024-12-11,567,2,97.14,48.57,99,1,1,1,2,1,2,5,Lost / Churned,0.693,High,2024-12
+C00686,Budget,Referral,2024-07-02,729,5,100.01,20.0,68,1,0,0,2,3,2,7,Needs Attention,0.6,Medium,2024-07
+C00687,Mid-tier,Email,2025-06-01,395,2,190.86,95.43,70,3,1,0,2,1,3,6,Lost / Churned,0.374,Medium,2025-06
+C00688,Budget,Paid Social,2025-11-29,214,0,0.0,0.0,214,0,1,1,1,1,1,3,Lost / Churned,0.97,High,2025-11
+C00689,Budget,Email,2025-01-25,522,4,155.18,38.8,68,1,1,0,2,3,3,8,Needs Attention,0.358,Medium,2025-01
+C00690,Mid-tier,Direct,2024-10-28,611,5,310.41,62.08,25,4,0,0,4,3,4,11,Loyal Customers,0.499,Medium,2024-10
+C00691,Budget,Referral,2025-02-02,514,5,117.38,23.48,44,1,0,0,3,3,2,8,Needs Attention,0.468,Medium,2025-02
+C00692,Mid-tier,Email,2026-03-02,121,1,104.62,104.62,56,0,1,0,3,1,2,6,Needs Attention,0.246,Low,2026-03
+C00693,Budget,Organic Search,2025-05-07,420,6,198.85,33.14,59,0,0,0,3,4,3,10,Needs Attention,0.253,Low,2025-05
+C00694,Premium,Organic Search,2024-08-31,669,14,3897.16,278.37,16,0,1,0,5,5,5,15,Champions,0.033,Low,2024-08
+C00695,Mid-tier,Direct,2024-12-11,567,7,796.03,113.72,43,0,0,0,3,4,5,12,Needs Attention,0.032,Low,2024-12
+C00696,Mid-tier,Paid Social,2024-03-15,838,11,1245.76,113.25,2,3,0,0,5,5,5,15,Champions,0.074,Low,2024-03
+C00697,Premium,Paid Social,2025-01-12,535,9,1616.35,179.59,16,0,1,0,5,5,5,15,Champions,0.049,Low,2025-01
+C00698,Mid-tier,Referral,2025-05-06,421,4,298.87,74.72,2,4,0,0,5,3,4,12,Loyal Customers,0.396,Medium,2025-05
+C00699,Mid-tier,Email,2024-02-24,858,10,857.48,85.75,55,1,1,0,3,5,5,13,Needs Attention,0.039,Low,2024-02
+C00700,Budget,Paid Social,2026-03-19,104,1,33.7,33.7,7,0,0,0,5,1,1,7,New / Low Engagement,0.373,Medium,2026-03
+C00701,Mid-tier,Email,2024-08-12,688,9,563.67,62.63,11,0,1,0,5,5,4,14,Champions,0.028,Low,2024-08
+C00702,Budget,Organic Search,2024-05-17,775,5,219.14,43.83,116,2,0,1,1,3,3,7,Needs Attention,0.639,High,2024-05
+C00703,Mid-tier,Referral,2024-07-08,723,5,329.53,65.91,89,4,0,0,2,3,4,9,Needs Attention,0.607,High,2024-07
+C00704,Budget,Paid Social,2026-01-15,167,1,43.32,43.32,92,0,0,1,2,1,1,4,Lost / Churned,0.517,Medium,2026-01
+C00705,Mid-tier,Organic Search,2024-11-06,602,3,197.94,65.98,85,3,0,0,2,2,3,7,Lost / Churned,0.568,Medium,2024-11
+C00706,Budget,Organic Search,2025-10-10,264,2,35.54,17.77,50,0,1,0,3,1,1,5,Needs Attention,0.543,Medium,2025-10
+C00707,Mid-tier,Organic Search,2024-04-28,794,5,309.15,61.83,55,0,1,0,3,3,4,10,Needs Attention,0.618,High,2024-04
+C00708,Budget,Organic Search,2025-11-07,236,1,25.45,25.45,112,2,1,1,1,1,1,3,Lost / Churned,0.587,Medium,2025-11
+C00709,Budget,Direct,2025-11-30,213,1,21.32,21.32,57,4,0,0,3,1,1,5,Needs Attention,0.507,Medium,2025-11
+C00710,Budget,Direct,2024-07-17,714,4,172.77,43.19,125,4,0,1,1,3,3,7,Needs Attention,0.685,High,2024-07
+C00711,Budget,Email,2024-05-01,791,5,99.9,19.98,129,4,0,1,1,3,2,6,Needs Attention,0.772,High,2024-05
+C00712,Mid-tier,Referral,2024-03-02,851,6,363.7,60.62,6,1,0,0,5,4,4,13,Champions,0.602,High,2024-03
+C00713,Budget,Organic Search,2025-09-22,282,1,25.8,25.8,61,4,0,0,2,1,1,4,Lost / Churned,0.567,Medium,2025-09
+C00714,Budget,Direct,2025-11-24,219,3,111.06,37.02,24,0,0,0,4,2,2,8,New / Low Engagement,0.292,Low,2025-11
+C00715,Mid-tier,Direct,2024-05-05,787,10,490.1,49.01,6,3,0,0,5,5,4,14,Champions,0.083,Low,2024-05
+C00716,Budget,Paid Social,2026-03-31,92,1,35.17,35.17,17,0,1,0,5,1,1,7,New / Low Engagement,0.42,Medium,2026-03
+C00717,Budget,Email,2025-09-02,302,1,29.63,29.63,131,0,1,1,1,1,1,3,Lost / Churned,0.686,High,2025-09
+C00718,Budget,Email,2024-09-17,652,4,148.73,37.18,66,1,1,0,2,3,3,8,Needs Attention,0.437,Medium,2024-09
+C00719,Budget,Organic Search,2026-03-25,98,1,22.64,22.64,38,1,0,0,4,1,1,6,New / Low Engagement,0.4,Medium,2026-03
+C00720,Mid-tier,Direct,2024-03-10,843,8,827.31,103.41,40,2,0,0,3,4,5,12,Needs Attention,0.14,Low,2024-03
+C00721,Budget,Direct,2026-02-06,145,1,17.46,17.46,57,0,1,0,3,1,1,5,Needs Attention,0.365,Medium,2026-02
+C00722,Budget,Paid Social,2026-02-19,132,1,27.33,27.33,18,2,0,0,5,1,1,7,New / Low Engagement,0.421,Medium,2026-02
+C00723,Budget,Organic Search,2024-03-09,844,7,235.99,33.71,75,0,0,0,2,4,3,9,At Risk (High Value),0.136,Low,2024-03
+C00724,Mid-tier,Direct,2025-08-08,327,1,59.42,59.42,153,4,0,1,1,1,1,3,Lost / Churned,0.678,High,2025-08
+C00725,Mid-tier,Direct,2025-05-30,397,1,118.19,118.19,177,4,0,1,1,1,2,4,Lost / Churned,0.647,High,2025-05
+C00726,Budget,Paid Social,2024-06-13,748,4,133.48,33.37,45,3,0,0,3,3,2,8,Needs Attention,0.685,High,2024-06
+C00727,Mid-tier,Paid Social,2024-07-12,719,10,725.84,72.58,39,1,1,0,4,5,4,13,Champions,0.049,Low,2024-07
+C00728,Budget,Direct,2025-07-25,341,3,69.82,23.27,58,0,0,0,3,2,2,7,Needs Attention,0.534,Medium,2025-07
+C00729,Budget,Direct,2025-01-20,527,3,66.96,22.32,142,0,0,1,1,2,2,5,Lost / Churned,0.589,Medium,2025-01
+C00730,Budget,Email,2024-10-08,631,8,250.28,31.29,20,1,0,0,4,4,3,11,Loyal Customers,0.117,Low,2024-10
+C00731,Mid-tier,Direct,2025-10-17,257,1,117.93,117.93,80,3,0,0,2,1,2,5,Lost / Churned,0.583,Medium,2025-10
+C00732,Premium,Organic Search,2024-09-17,652,15,2658.79,177.25,2,1,0,0,5,5,5,15,Champions,0.049,Low,2024-09
+C00733,Mid-tier,Direct,2025-11-10,233,3,243.09,81.03,35,0,0,0,4,2,3,9,New / Low Engagement,0.213,Low,2025-11
+C00734,Budget,Organic Search,2025-09-20,284,2,30.53,15.27,37,0,0,0,4,1,1,6,New / Low Engagement,0.567,Medium,2025-09
+C00735,Budget,Organic Search,2024-08-20,680,5,183.07,36.61,40,2,0,0,3,3,3,9,Needs Attention,0.623,High,2024-08
+C00736,Budget,Direct,2024-09-13,656,8,195.8,24.48,85,0,0,0,2,4,3,9,At Risk (High Value),0.121,Low,2024-09
+C00737,Mid-tier,Organic Search,2025-03-11,477,7,383.3,54.76,39,0,0,0,4,4,4,12,Champions,0.161,Low,2025-03
+C00738,Premium,Email,2024-11-14,594,5,1152.92,230.58,57,1,0,0,3,3,5,11,Needs Attention,0.283,Low,2024-11
+C00739,Mid-tier,Email,2025-05-07,420,2,245.12,122.56,1,0,0,0,5,1,3,9,New / Low Engagement,0.249,Low,2025-05
+C00740,Premium,Email,2026-03-22,101,1,117.98,117.98,16,3,1,0,5,1,2,8,New / Low Engagement,0.311,Medium,2026-03
+C00741,Mid-tier,Email,2024-12-16,562,9,593.88,65.99,41,1,0,0,3,5,4,12,Needs Attention,0.037,Low,2024-12
+C00742,Premium,Paid Social,2025-12-31,182,4,1188.87,297.22,10,1,0,0,5,3,5,13,Loyal Customers,0.083,Low,2025-12
+C00743,Budget,Paid Social,2024-02-01,881,5,88.46,17.69,92,1,0,1,2,3,2,7,Needs Attention,0.792,High,2024-02
+C00744,Premium,Referral,2026-01-06,176,3,700.31,233.44,28,0,0,0,4,2,4,10,New / Low Engagement,0.075,Low,2026-01
+C00745,Budget,Direct,2024-10-20,619,9,305.73,33.97,39,1,0,0,4,5,4,13,Champions,0.161,Low,2024-10
+C00746,Budget,Direct,2026-01-22,160,1,35.07,35.07,14,1,0,0,5,1,1,7,New / Low Engagement,0.476,Medium,2026-01
+C00747,Budget,Referral,2025-05-07,420,4,146.57,36.64,21,1,1,0,4,3,3,10,Loyal Customers,0.45,Medium,2025-05
+C00748,Mid-tier,Direct,2025-04-05,452,4,259.13,64.78,93,1,1,1,2,3,3,8,Needs Attention,0.558,Medium,2025-04
+C00749,Mid-tier,Paid Social,2024-06-20,741,8,462.13,57.77,47,0,1,0,3,4,4,11,Needs Attention,0.143,Low,2024-06
+C00750,Budget,Paid Social,2025-10-18,256,1,53.54,53.54,80,2,0,0,2,1,1,4,Lost / Churned,0.592,Medium,2025-10
+C00751,Budget,Referral,2025-02-22,494,2,101.14,50.57,37,3,0,0,4,1,2,7,New / Low Engagement,0.546,Medium,2025-02
+C00752,Mid-tier,Referral,2024-12-03,575,3,325.69,108.56,108,1,1,1,1,2,4,7,Lost / Churned,0.63,High,2024-12
+C00753,Budget,Organic Search,2025-12-21,192,1,30.99,30.99,32,0,1,0,4,1,1,6,New / Low Engagement,0.463,Medium,2025-12
+C00754,Premium,Referral,2026-03-01,122,4,912.98,228.25,18,1,0,0,5,3,5,13,Loyal Customers,0.11,Low,2026-03
+C00755,Mid-tier,Direct,2025-07-22,344,5,421.95,84.39,17,0,0,0,5,3,4,12,Loyal Customers,0.2,Low,2025-07
+C00756,Budget,Referral,2025-04-10,447,2,105.94,52.97,25,1,0,0,4,1,2,7,New / Low Engagement,0.524,Medium,2025-04
+C00757,Budget,Organic Search,2026-03-13,110,1,34.43,34.43,39,0,0,0,4,1,1,6,New / Low Engagement,0.315,Medium,2026-03
+C00758,Budget,Email,2025-09-08,296,3,60.32,20.11,100,1,0,1,1,2,1,4,Lost / Churned,0.659,High,2025-09
+C00759,Budget,Direct,2024-03-17,836,5,152.78,30.56,69,3,0,0,2,3,3,8,Needs Attention,0.621,High,2024-03
+C00760,Budget,Organic Search,2025-12-28,185,1,30.29,30.29,58,0,0,0,3,1,1,5,Needs Attention,0.412,Medium,2025-12
+C00761,Budget,Paid Social,2024-05-19,773,3,79.91,26.64,143,4,0,1,1,2,2,5,Lost / Churned,0.747,High,2024-05
+C00762,Mid-tier,Email,2024-09-03,666,7,378.4,54.06,78,0,0,0,2,4,4,10,At Risk (High Value),0.135,Low,2024-09
+C00763,Budget,Email,2024-02-24,858,13,513.15,39.47,24,0,0,0,4,5,4,13,Champions,0.041,Low,2024-02
+C00764,Premium,Organic Search,2024-02-06,876,36,5694.25,158.17,10,0,0,0,5,5,5,15,Champions,0.018,Low,2024-02
+C00765,Premium,Paid Social,2024-12-21,557,6,1978.52,329.75,59,2,1,0,3,4,5,12,Needs Attention,0.302,Medium,2024-12
+C00766,Budget,Organic Search,2025-02-06,510,4,109.96,27.49,29,0,1,0,4,3,2,9,Loyal Customers,0.459,Medium,2025-02
+C00767,Mid-tier,Direct,2024-04-06,816,10,1158.21,115.82,98,0,0,1,2,5,5,12,At Risk (High Value),0.027,Low,2024-04
+C00768,Budget,Paid Social,2025-08-06,329,3,120.3,40.1,64,2,0,0,2,2,2,6,Lost / Churned,0.503,Medium,2025-08
+C00769,Mid-tier,Organic Search,2025-05-20,407,3,200.39,66.8,42,0,0,0,3,2,3,8,Needs Attention,0.34,Medium,2025-05
+C00770,Budget,Referral,2024-04-07,815,6,106.35,17.72,91,0,1,1,2,4,2,8,At Risk (High Value),0.556,Medium,2024-04
+C00771,Mid-tier,Email,2024-12-08,570,5,487.86,97.57,16,1,0,0,5,3,4,12,Loyal Customers,0.272,Low,2024-12
+C00772,Budget,Referral,2024-12-28,550,4,128.3,32.08,76,1,0,0,2,3,2,7,Needs Attention,0.512,Medium,2024-12
+C00773,Mid-tier,Paid Social,2024-03-10,843,7,472.31,67.47,28,2,0,0,4,4,4,12,Champions,0.451,Medium,2024-03
+C00774,Mid-tier,Referral,2024-08-30,670,2,170.0,85.0,204,2,0,1,1,1,3,5,Lost / Churned,0.675,High,2024-08
+C00775,Budget,Referral,2024-02-24,858,7,257.79,36.83,58,0,0,0,3,4,3,10,Needs Attention,0.152,Low,2024-02
+C00776,Premium,Referral,2025-08-14,321,8,1714.37,214.3,17,0,1,0,5,4,5,14,Champions,0.045,Low,2025-08
+C00777,Budget,Organic Search,2025-11-29,214,1,45.5,45.5,126,2,0,1,1,1,1,3,Lost / Churned,0.562,Medium,2025-11
+C00778,Budget,Direct,2024-08-17,683,8,165.76,20.72,28,0,1,0,4,4,3,11,Loyal Customers,0.174,Low,2024-08
+C00779,Budget,Organic Search,2025-03-05,483,6,199.59,33.26,31,0,0,0,4,4,3,11,Loyal Customers,0.293,Low,2025-03
+C00780,Budget,Email,2025-02-04,512,3,103.93,34.64,89,1,1,0,2,2,2,6,Lost / Churned,0.486,Medium,2025-02
+C00781,Mid-tier,Organic Search,2024-10-29,610,6,774.17,129.03,85,2,0,0,2,4,5,11,At Risk (High Value),0.397,Medium,2024-10
+C00782,Budget,Paid Social,2026-01-11,171,1,20.46,20.46,92,0,0,1,2,1,1,4,Lost / Churned,0.618,High,2026-01
+C00783,Premium,Referral,2025-04-16,441,12,3535.2,294.6,9,0,1,0,5,5,5,15,Champions,0.016,Low,2025-04
+C00784,Premium,Direct,2026-03-06,117,2,437.52,218.76,36,0,1,0,4,1,4,9,New / Low Engagement,0.101,Low,2026-03
+C00785,Premium,Direct,2024-11-09,599,6,1469.06,244.84,14,0,0,0,5,4,5,14,Champions,0.186,Low,2024-11
+C00786,Mid-tier,Organic Search,2025-11-14,229,1,136.05,136.05,77,1,1,0,2,1,3,6,Lost / Churned,0.535,Medium,2025-11
+C00787,Premium,Paid Social,2026-01-05,177,5,1544.86,308.97,3,1,0,0,5,3,5,13,Loyal Customers,0.096,Low,2026-01
+C00788,Premium,Referral,2024-11-21,587,6,1012.63,168.77,90,4,1,0,2,4,5,11,At Risk (High Value),0.374,Medium,2024-11
+C00789,Mid-tier,Paid Social,2025-03-31,457,7,602.28,86.04,72,1,0,0,2,4,4,10,At Risk (High Value),0.129,Low,2025-03
+C00790,Budget,Paid Social,2024-03-08,845,3,67.18,22.39,238,2,0,1,1,2,2,5,Lost / Churned,0.772,High,2024-03
+C00791,Budget,Paid Social,2024-02-05,877,5,121.59,24.32,94,1,0,1,2,3,2,7,Needs Attention,0.653,High,2024-02
+C00792,Premium,Paid Social,2024-06-22,739,6,832.46,138.74,106,3,1,1,1,4,5,10,At Risk (High Value),0.651,High,2024-06
+C00793,Mid-tier,Email,2024-02-16,866,12,1091.93,90.99,43,1,0,0,3,5,5,13,Needs Attention,0.043,Low,2024-02
+C00794,Premium,Paid Social,2024-06-14,747,13,4000.6,307.74,41,1,0,0,3,5,5,13,Needs Attention,0.091,Low,2024-06
+C00795,Mid-tier,Direct,2024-11-27,581,3,156.98,52.33,57,0,0,0,3,2,3,8,Needs Attention,0.455,Medium,2024-11
+C00796,Budget,Email,2024-02-16,866,9,230.43,25.6,44,0,1,0,3,5,3,11,Needs Attention,0.044,Low,2024-02
+C00797,Budget,Email,2024-04-08,814,6,117.9,19.65,62,0,1,0,2,4,2,8,At Risk (High Value),0.481,Medium,2024-04
+C00798,Mid-tier,Organic Search,2025-04-16,441,2,247.45,123.73,91,4,0,1,2,1,3,6,Lost / Churned,0.609,High,2025-04
+C00799,Premium,Referral,2024-07-26,705,9,1262.85,140.32,43,2,1,0,3,5,5,13,Needs Attention,0.079,Low,2024-07
+C00800,Budget,Referral,2025-08-09,326,5,145.13,29.03,15,0,0,0,5,3,3,11,Loyal Customers,0.323,Medium,2025-08
+C00801,Mid-tier,Email,2025-03-27,461,5,241.13,48.23,39,1,0,0,4,3,3,10,Loyal Customers,0.335,Medium,2025-03
+C00802,Premium,Direct,2024-10-23,616,11,3476.69,316.06,11,1,0,0,5,5,5,15,Champions,0.099,Low,2024-10
+C00803,Mid-tier,Paid Social,2024-05-29,763,6,385.48,64.25,104,1,1,1,1,4,4,9,At Risk (High Value),0.688,High,2024-05
+C00804,Mid-tier,Email,2024-11-30,578,6,371.12,61.85,23,0,1,0,4,4,4,12,Champions,0.294,Low,2024-11
+C00805,Mid-tier,Referral,2024-04-19,803,11,608.36,55.31,3,2,0,0,5,5,4,14,Champions,0.044,Low,2024-04
+C00806,Budget,Paid Social,2024-07-18,713,3,82.08,27.36,149,0,1,1,1,2,2,5,Lost / Churned,0.736,High,2024-07
+C00807,Budget,Referral,2025-12-28,185,2,90.01,45.01,39,3,0,0,4,1,2,7,New / Low Engagement,0.437,Medium,2025-12
+C00808,Budget,Email,2024-09-26,643,3,61.22,20.41,117,0,1,1,1,2,1,4,Lost / Churned,0.727,High,2024-09
+C00809,Budget,Referral,2026-01-17,165,1,51.67,51.67,63,0,1,0,2,1,1,4,Lost / Churned,0.451,Medium,2026-01
+C00810,Budget,Email,2025-08-10,325,2,81.16,40.58,19,3,1,0,4,1,2,7,New / Low Engagement,0.593,Medium,2025-08
+C00811,Budget,Organic Search,2025-03-24,464,6,291.84,48.64,14,1,0,0,5,4,4,13,Champions,0.375,Medium,2025-03
+C00812,Mid-tier,Organic Search,2024-05-10,782,5,429.41,85.88,125,4,0,1,1,3,4,8,Needs Attention,0.651,High,2024-05
+C00813,Budget,Organic Search,2025-05-02,425,1,38.39,38.39,120,0,1,1,1,1,1,3,Lost / Churned,0.7,High,2025-05
+C00814,Budget,Referral,2025-10-17,257,1,29.3,29.3,11,4,1,0,5,1,1,7,New / Low Engagement,0.495,Medium,2025-10
+C00815,Budget,Organic Search,2026-04-01,91,0,0.0,0.0,91,0,0,1,2,1,1,4,Lost / Churned,0.987,High,2026-04
+C00816,Premium,Paid Social,2024-09-10,659,5,951.67,190.33,98,1,0,1,2,3,5,10,Needs Attention,0.439,Medium,2024-09
+C00817,Premium,Organic Search,2025-04-10,447,8,2321.17,290.15,1,1,0,0,5,4,5,14,Champions,0.094,Low,2025-04
+C00818,Budget,Paid Social,2025-01-20,527,5,213.86,42.77,51,0,0,0,3,3,3,9,Needs Attention,0.324,Medium,2025-01
+C00819,Mid-tier,Referral,2024-01-13,900,25,1695.6,67.82,21,0,0,0,4,5,5,14,Champions,0.029,Low,2024-01
+C00820,Mid-tier,Organic Search,2024-02-14,868,4,233.62,58.41,102,3,0,1,1,3,3,7,Needs Attention,0.693,High,2024-02
+C00821,Premium,Direct,2025-03-03,485,7,1615.39,230.77,18,0,1,0,5,4,5,14,Champions,0.073,Low,2025-03
+C00822,Mid-tier,Referral,2025-02-12,504,4,351.99,88.0,49,0,0,0,3,3,4,10,Needs Attention,0.352,Medium,2025-02
+C00823,Budget,Paid Social,2026-03-25,98,0,0.0,0.0,98,1,0,1,2,1,1,4,Lost / Churned,0.988,High,2026-03
+C00824,Mid-tier,Organic Search,2024-04-02,820,13,949.36,73.03,52,0,0,0,3,5,5,13,Needs Attention,0.048,Low,2024-04
+C00825,Mid-tier,Direct,2026-02-24,127,1,85.19,85.19,40,0,0,0,3,1,2,6,Needs Attention,0.293,Low,2026-02
+C00826,Budget,Direct,2024-07-30,701,3,138.76,46.25,196,3,0,1,1,2,3,6,Lost / Churned,0.694,High,2024-07
+C00827,Mid-tier,Email,2024-06-30,731,9,614.3,68.26,59,1,1,0,3,5,4,12,Needs Attention,0.049,Low,2024-06
+C00828,Mid-tier,Referral,2025-08-18,317,1,48.77,48.77,139,4,0,1,1,1,1,3,Lost / Churned,0.65,High,2025-08
+C00829,Budget,Email,2025-02-23,493,2,36.68,18.34,136,2,0,1,1,1,1,3,Lost / Churned,0.741,High,2025-02
+C00830,Mid-tier,Organic Search,2026-01-03,179,4,398.21,99.55,11,0,0,0,5,3,4,12,Loyal Customers,0.187,Low,2026-01
+C00831,Budget,Referral,2025-11-18,225,1,31.57,31.57,70,2,0,0,2,1,1,4,Lost / Churned,0.528,Medium,2025-11
+C00832,Budget,Direct,2025-02-25,491,4,111.12,27.78,54,0,0,0,3,3,2,8,Needs Attention,0.387,Medium,2025-02
+C00833,Budget,Direct,2024-07-17,714,3,120.1,40.03,98,3,1,1,2,2,2,6,Lost / Churned,0.737,High,2024-07
+C00834,Mid-tier,Organic Search,2024-09-28,641,13,858.18,66.01,63,1,0,0,2,5,5,12,At Risk (High Value),0.044,Low,2024-09
+C00835,Budget,Paid Social,2025-04-02,455,3,131.25,43.75,55,0,1,0,3,2,2,7,Needs Attention,0.492,Medium,2025-04
+C00836,Budget,Referral,2026-02-24,127,0,0.0,0.0,127,4,0,1,1,1,1,3,Lost / Churned,0.989,High,2026-02
+C00837,Budget,Organic Search,2025-05-29,398,2,92.94,46.47,144,3,0,1,1,1,2,4,Lost / Churned,0.65,High,2025-05
+C00838,Premium,Organic Search,2024-02-18,864,8,1359.71,169.96,86,0,0,0,2,4,5,11,At Risk (High Value),0.106,Low,2024-02
+C00839,Budget,Direct,2024-01-09,904,11,293.0,26.64,67,1,0,0,2,5,4,11,At Risk (High Value),0.146,Low,2024-01
+C00840,Budget,Email,2024-08-30,670,2,94.25,47.12,115,1,0,1,1,1,2,4,Lost / Churned,0.654,High,2024-08
+C00841,Mid-tier,Direct,2024-11-28,580,9,503.67,55.96,61,0,0,0,2,5,4,11,At Risk (High Value),0.015,Low,2024-11
+C00842,Mid-tier,Organic Search,2026-03-19,104,2,181.29,90.64,9,1,0,0,5,1,3,9,New / Low Engagement,0.306,Medium,2026-03
+C00843,Budget,Paid Social,2024-05-07,785,3,96.33,32.11,111,3,1,1,1,2,2,5,Lost / Churned,0.799,High,2024-05
+C00844,Mid-tier,Referral,2026-03-24,99,1,66.4,66.4,39,0,1,0,4,1,2,7,New / Low Engagement,0.393,Medium,2026-03
+C00845,Budget,Referral,2025-02-22,494,2,58.6,29.3,34,4,0,0,4,1,1,6,New / Low Engagement,0.594,Medium,2025-02
+C00846,Budget,Referral,2024-10-12,627,4,185.46,46.37,111,2,0,1,1,3,3,7,Needs Attention,0.605,High,2024-10
+C00847,Budget,Referral,2024-02-23,859,3,99.14,33.05,110,2,0,1,1,2,2,5,Lost / Churned,0.762,High,2024-02
+C00848,Mid-tier,Direct,2025-08-31,304,2,184.95,92.47,86,3,1,0,2,1,3,6,Lost / Churned,0.434,Medium,2025-08
+C00849,Budget,Referral,2025-03-24,464,4,82.9,20.73,74,0,0,0,2,3,2,7,Needs Attention,0.533,Medium,2025-03
+C00850,Mid-tier,Organic Search,2024-05-20,772,8,487.47,60.93,46,1,0,0,3,4,4,11,Needs Attention,0.15,Low,2024-05
+C00851,Budget,Organic Search,2025-08-14,321,1,24.69,24.69,125,1,0,1,1,1,1,3,Lost / Churned,0.691,High,2025-08
+C00852,Mid-tier,Direct,2025-10-07,267,3,343.75,114.58,48,1,0,0,3,2,4,9,Needs Attention,0.355,Medium,2025-10
+C00853,Mid-tier,Organic Search,2026-02-11,140,1,89.74,89.74,90,0,0,0,2,1,2,5,Lost / Churned,0.298,Low,2026-02
+C00854,Budget,Paid Social,2026-03-17,106,0,0.0,0.0,106,4,0,1,1,1,1,3,Lost / Churned,0.993,High,2026-03
+C00855,Budget,Referral,2024-12-23,555,3,51.87,17.29,144,0,1,1,1,2,1,4,Lost / Churned,0.714,High,2024-12
+C00856,Budget,Organic Search,2024-12-17,561,3,126.21,42.07,98,1,1,1,2,2,2,6,Lost / Churned,0.643,High,2024-12
+C00857,Mid-tier,Organic Search,2025-10-03,271,3,199.14,66.38,35,3,0,0,4,2,3,9,New / Low Engagement,0.354,Medium,2025-10
+C00858,Budget,Paid Social,2024-12-31,547,3,78.43,26.14,47,0,1,0,3,2,2,7,Needs Attention,0.666,High,2024-12
+C00859,Budget,Email,2025-02-23,493,4,53.49,13.37,53,0,0,0,3,3,1,7,Needs Attention,0.534,Medium,2025-02
+C00860,Mid-tier,Referral,2025-02-23,493,3,222.64,74.21,129,0,1,1,1,2,3,6,Lost / Churned,0.521,Medium,2025-02
+C00861,Mid-tier,Organic Search,2024-09-26,643,6,576.46,96.08,98,1,0,1,2,4,4,10,At Risk (High Value),0.393,Medium,2024-09
+C00862,Budget,Direct,2025-06-05,391,2,74.63,37.31,49,0,0,0,3,1,2,6,Needs Attention,0.533,Medium,2025-06
+C00863,Budget,Referral,2024-07-20,711,3,59.88,19.96,44,3,0,0,3,2,1,6,Needs Attention,0.68,High,2024-07
+C00864,Mid-tier,Organic Search,2025-06-03,393,5,332.59,66.52,20,1,0,0,4,3,4,11,Loyal Customers,0.392,Medium,2025-06
+C00865,Premium,Organic Search,2024-07-09,722,21,4477.2,213.2,29,0,0,0,4,5,5,14,Champions,0.025,Low,2024-07
+C00866,Budget,Email,2024-08-08,692,11,179.86,16.35,26,1,0,0,4,5,3,12,Loyal Customers,0.098,Low,2024-08
+C00867,Budget,Paid Social,2025-07-07,359,2,81.78,40.89,4,2,0,0,5,1,2,8,New / Low Engagement,0.619,High,2025-07
+C00868,Mid-tier,Referral,2026-01-31,151,2,118.83,59.42,17,1,0,0,5,1,2,8,New / Low Engagement,0.348,Medium,2026-01
+C00869,Premium,Paid Social,2026-02-16,135,1,163.63,163.63,60,4,1,0,3,1,3,7,Needs Attention,0.208,Low,2026-02
+C00870,Budget,Direct,2024-10-03,636,6,204.22,34.04,58,2,0,0,3,4,3,10,Needs Attention,0.475,Medium,2024-10
+C00871,Budget,Direct,2024-01-25,888,6,273.64,45.61,34,0,1,0,4,4,4,12,Champions,0.492,Medium,2024-01
+C00872,Mid-tier,Email,2024-09-18,651,6,414.73,69.12,46,3,0,0,3,4,4,11,Needs Attention,0.464,Medium,2024-09
+C00873,Mid-tier,Organic Search,2025-03-23,465,8,509.56,63.69,9,1,0,0,5,4,4,13,Champions,0.079,Low,2025-03
+C00874,Premium,Paid Social,2026-01-31,151,2,503.52,251.76,59,2,0,0,3,1,4,8,Needs Attention,0.11,Low,2026-01
+C00875,Budget,Referral,2026-01-31,151,0,0.0,0.0,151,0,1,1,1,1,1,3,Lost / Churned,0.981,High,2026-01
+C00876,Mid-tier,Direct,2024-04-02,820,8,480.05,60.01,60,2,1,0,3,4,4,11,Needs Attention,0.279,Low,2024-04
+C00877,Premium,Direct,2025-03-11,477,12,2363.99,197.0,4,0,1,0,5,5,5,15,Champions,0.022,Low,2025-03
+C00878,Premium,Direct,2025-09-03,301,4,666.33,166.58,47,2,0,0,3,3,4,10,Needs Attention,0.132,Low,2025-09
+C00879,Premium,Paid Social,2025-06-09,387,5,1000.32,200.06,38,0,1,0,4,3,5,12,Loyal Customers,0.111,Low,2025-06
+C00880,Budget,Email,2024-01-18,895,13,213.55,16.43,38,1,0,0,4,5,3,12,Loyal Customers,0.095,Low,2024-01
+C00881,Budget,Direct,2026-01-02,180,1,34.72,34.72,42,1,0,0,3,1,1,5,Needs Attention,0.522,Medium,2026-01
+C00882,Mid-tier,Referral,2025-11-01,242,5,326.22,65.24,6,1,0,0,5,3,4,12,Loyal Customers,0.295,Low,2025-11
+C00883,Mid-tier,Email,2024-03-26,827,13,1038.76,79.9,3,0,0,0,5,5,5,15,Champions,0.015,Low,2024-03
+C00884,Budget,Direct,2025-05-09,418,3,148.66,49.55,6,0,1,0,5,2,3,10,New / Low Engagement,0.411,Medium,2025-05
+C00885,Mid-tier,Email,2024-09-15,654,7,600.21,85.74,61,0,1,0,2,4,4,10,At Risk (High Value),0.059,Low,2024-09
+C00886,Budget,Direct,2024-07-02,729,7,237.74,33.96,48,0,0,0,3,4,3,10,Needs Attention,0.15,Low,2024-07
+C00887,Mid-tier,Organic Search,2024-09-02,667,9,718.41,79.82,0,2,0,0,5,5,4,14,Champions,0.057,Low,2024-09
+C00888,Budget,Email,2024-06-08,753,4,157.36,39.34,66,2,0,0,2,3,3,8,Needs Attention,0.547,Medium,2024-06
+C00889,Budget,Paid Social,2024-12-11,567,6,205.05,34.18,1,0,0,0,5,4,3,12,Loyal Customers,0.346,Medium,2024-12
+C00890,Budget,Direct,2026-02-15,136,0,0.0,0.0,136,0,0,1,1,1,1,3,Lost / Churned,0.984,High,2026-02
+C00891,Budget,Paid Social,2024-02-11,871,3,100.8,33.6,38,3,0,0,4,2,2,8,New / Low Engagement,0.738,High,2024-02
+C00892,Mid-tier,Referral,2024-07-17,714,4,406.49,101.62,93,3,0,1,2,3,4,9,Needs Attention,0.694,High,2024-07
+C00893,Budget,Referral,2024-03-08,845,9,244.85,27.21,52,0,0,0,3,5,3,11,Needs Attention,0.083,Low,2024-03
+C00894,Budget,Organic Search,2024-11-04,604,5,228.08,45.62,56,1,0,0,3,3,3,9,Needs Attention,0.444,Medium,2024-11
+C00895,Premium,Referral,2024-08-26,674,10,1789.02,178.9,9,0,1,0,5,5,5,15,Champions,0.035,Low,2024-08
+C00896,Budget,Organic Search,2026-02-19,132,0,0.0,0.0,132,0,0,1,1,1,1,3,Lost / Churned,0.986,High,2026-02
+C00897,Budget,Referral,2026-03-01,122,0,0.0,0.0,122,1,1,1,1,1,1,3,Lost / Churned,0.983,High,2026-03
+C00898,Budget,Organic Search,2025-05-27,400,2,56.95,28.48,30,3,0,0,4,1,1,6,New / Low Engagement,0.61,High,2025-05
+C00899,Budget,Paid Social,2025-06-26,370,3,43.78,14.59,97,1,0,1,2,2,1,5,Lost / Churned,0.761,High,2025-06
+C00900,Budget,Paid Social,2025-04-06,451,4,73.46,18.37,2,0,1,0,5,3,2,10,Loyal Customers,0.635,High,2025-04
+C00901,Premium,Email,2025-03-03,485,13,3212.98,247.15,35,0,0,0,4,5,5,14,Champions,0.018,Low,2025-03
+C00902,Budget,Referral,2024-12-18,560,2,47.61,23.8,105,0,0,1,1,1,1,3,Lost / Churned,0.663,High,2024-12
+C00903,Budget,Paid Social,2024-07-03,728,2,39.09,19.55,144,4,1,1,1,1,1,3,Lost / Churned,0.772,High,2024-07
+C00904,Budget,Email,2024-06-17,744,4,70.27,17.57,69,1,0,0,2,3,2,7,Needs Attention,0.71,High,2024-06
+C00905,Premium,Email,2025-08-05,330,4,1229.85,307.46,37,4,0,0,4,3,5,12,Loyal Customers,0.169,Low,2025-08
+C00906,Budget,Organic Search,2024-12-16,562,1,29.46,29.46,199,0,1,1,1,1,1,3,Lost / Churned,0.735,High,2024-12
+C00907,Budget,Organic Search,2025-03-27,461,5,98.22,19.64,108,1,0,1,1,3,2,6,Needs Attention,0.627,High,2025-03
+C00908,Budget,Email,2025-12-18,195,0,0.0,0.0,195,0,0,1,1,1,1,3,Lost / Churned,0.958,High,2025-12
+C00909,Mid-tier,Paid Social,2024-12-22,556,3,257.9,85.97,113,2,0,1,1,2,3,6,Lost / Churned,0.575,Medium,2024-12
+C00910,Premium,Direct,2025-05-15,412,5,826.71,165.34,3,1,1,0,5,3,5,13,Loyal Customers,0.202,Low,2025-05
+C00911,Budget,Organic Search,2025-01-15,532,1,42.16,42.16,239,3,1,1,1,1,1,3,Lost / Churned,0.746,High,2025-01
+C00912,Budget,Paid Social,2024-12-22,556,7,308.45,44.06,15,0,0,0,5,4,4,13,Champions,0.133,Low,2024-12
+C00913,Mid-tier,Direct,2024-07-17,714,6,583.93,97.32,99,3,1,1,2,4,4,10,At Risk (High Value),0.499,Medium,2024-07
+C00914,Premium,Direct,2025-09-07,297,3,657.75,219.25,82,0,1,0,2,2,4,8,Lost / Churned,0.086,Low,2025-09
+C00915,Budget,Organic Search,2025-08-02,333,3,59.9,19.97,56,1,0,0,3,2,1,6,Needs Attention,0.61,High,2025-08
+C00916,Budget,Referral,2024-06-03,758,2,77.24,38.62,89,3,1,0,2,1,2,5,Lost / Churned,0.702,High,2024-06
+C00917,Mid-tier,Paid Social,2025-11-06,237,4,393.16,98.29,48,0,0,0,3,3,4,10,Needs Attention,0.214,Low,2025-11
+C00918,Budget,Paid Social,2025-11-13,230,2,90.35,45.17,60,1,0,0,3,1,2,6,Needs Attention,0.508,Medium,2025-11
+C00919,Budget,Direct,2024-08-29,671,4,138.76,34.69,14,2,1,0,5,3,3,11,Loyal Customers,0.685,High,2024-08
+C00920,Premium,Paid Social,2025-08-26,309,8,2067.21,258.4,23,0,0,0,4,4,5,13,Champions,0.044,Low,2025-08
+C00921,Budget,Email,2024-05-08,784,8,280.76,35.09,83,0,0,0,2,4,4,10,At Risk (High Value),0.075,Low,2024-05
+C00922,Budget,Paid Social,2026-03-22,101,0,0.0,0.0,101,0,0,1,1,1,1,3,Lost / Churned,0.983,High,2026-03
+C00923,Budget,Email,2025-02-07,509,1,26.63,26.63,226,0,0,1,1,1,1,3,Lost / Churned,0.644,High,2025-02
+C00924,Budget,Paid Social,2024-07-08,723,4,66.95,16.74,116,1,1,1,1,3,2,6,Needs Attention,0.757,High,2024-07
+C00925,Budget,Organic Search,2025-12-12,201,1,16.07,16.07,38,4,1,0,4,1,1,6,New / Low Engagement,0.464,Medium,2025-12
+C00926,Mid-tier,Email,2024-02-26,856,10,745.24,74.52,15,0,1,0,5,5,5,15,Champions,0.021,Low,2024-02
+C00927,Mid-tier,Email,2024-07-01,730,10,805.66,80.57,15,0,0,0,5,5,5,15,Champions,0.017,Low,2024-07
+C00928,Budget,Email,2024-06-21,740,5,105.47,21.09,74,2,0,0,2,3,2,7,Needs Attention,0.552,Medium,2024-06
+C00929,Budget,Direct,2025-03-20,468,2,72.91,36.45,84,2,0,0,2,1,2,5,Lost / Churned,0.659,High,2025-03
+C00930,Budget,Email,2026-01-13,169,1,19.95,19.95,36,1,1,0,4,1,1,6,New / Low Engagement,0.58,Medium,2026-01
+C00931,Mid-tier,Organic Search,2024-11-08,600,4,344.4,86.1,134,1,1,1,1,3,4,8,Needs Attention,0.609,High,2024-11
+C00932,Budget,Email,2025-04-23,434,2,48.59,24.3,19,2,0,0,4,1,1,6,New / Low Engagement,0.663,High,2025-04
+C00933,Mid-tier,Direct,2025-08-07,328,2,67.77,33.89,109,1,0,1,1,1,2,4,Lost / Churned,0.65,High,2025-08
+C00934,Mid-tier,Email,2024-01-21,892,6,406.9,67.82,161,1,0,1,1,4,4,9,At Risk (High Value),0.652,High,2024-01
+C00935,Budget,Paid Social,2025-03-06,482,2,62.67,31.34,72,3,0,0,2,1,2,5,Lost / Churned,0.654,High,2025-03
+C00936,Mid-tier,Direct,2024-02-17,865,6,449.23,74.87,93,1,1,1,2,4,4,10,At Risk (High Value),0.657,High,2024-02
+C00937,Budget,Direct,2025-03-08,480,3,125.69,41.9,86,1,0,0,2,2,2,6,Lost / Churned,0.566,Medium,2025-03
+C00938,Budget,Paid Social,2025-08-17,318,2,70.36,35.18,58,1,0,0,3,1,2,6,Needs Attention,0.612,High,2025-08
+C00939,Premium,Paid Social,2026-03-02,121,1,336.75,336.75,40,1,0,0,3,1,4,8,Needs Attention,0.138,Low,2026-03
+C00940,Budget,Referral,2024-06-10,751,5,77.58,15.52,43,1,0,0,3,3,2,8,Needs Attention,0.665,High,2024-06
+C00941,Mid-tier,Direct,2025-03-25,463,3,182.09,60.7,81,4,0,0,2,2,3,7,Lost / Churned,0.498,Medium,2025-03
+C00942,Mid-tier,Email,2026-01-12,170,2,154.3,77.15,54,1,0,0,3,1,3,7,Needs Attention,0.265,Low,2026-01
+C00943,Premium,Organic Search,2024-04-15,807,10,1957.92,195.79,53,3,0,0,3,5,5,13,Needs Attention,0.114,Low,2024-04
+C00944,Mid-tier,Referral,2026-02-09,142,1,99.84,99.84,46,0,1,0,3,1,2,6,Needs Attention,0.35,Medium,2026-02
+C00945,Mid-tier,Referral,2024-03-31,822,6,294.03,49.0,47,1,0,0,3,4,4,11,Needs Attention,0.576,Medium,2024-03
+C00946,Budget,Referral,2024-08-11,689,3,70.38,23.46,87,1,1,0,2,2,2,6,Lost / Churned,0.683,High,2024-08
+C00947,Budget,Paid Social,2025-11-04,239,3,110.19,36.73,19,1,0,0,4,2,2,8,New / Low Engagement,0.411,Medium,2025-11
+C00948,Mid-tier,Email,2024-01-01,912,9,537.98,59.78,3,0,1,0,5,5,4,14,Champions,0.027,Low,2024-01
+C00949,Budget,Email,2025-02-24,492,6,112.2,18.7,20,0,0,0,4,4,2,10,Loyal Customers,0.299,Low,2025-02
+C00950,Budget,Email,2025-07-31,335,2,68.87,34.44,135,1,1,1,1,1,2,4,Lost / Churned,0.637,High,2025-07
+C00951,Premium,Direct,2025-11-04,239,3,865.83,288.61,53,2,0,0,3,2,5,10,Needs Attention,0.12,Low,2025-11
+C00952,Budget,Email,2024-01-13,900,8,214.85,26.86,12,1,1,0,5,4,3,12,Loyal Customers,0.123,Low,2024-01
+C00953,Budget,Paid Social,2024-02-04,878,3,136.6,45.53,176,1,1,1,1,2,3,6,Lost / Churned,0.718,High,2024-02
+C00954,Mid-tier,Email,2024-10-31,608,3,183.0,61.0,182,4,1,1,1,2,3,6,Lost / Churned,0.468,Medium,2024-10
+C00955,Premium,Email,2025-09-15,289,5,1824.67,364.93,5,4,0,0,5,3,5,13,Loyal Customers,0.236,Low,2025-09
+C00956,Budget,Email,2025-02-22,494,1,24.15,24.15,233,1,0,1,1,1,1,3,Lost / Churned,0.744,High,2025-02
+C00957,Budget,Organic Search,2024-11-13,595,2,42.27,21.14,58,1,1,0,3,1,1,5,Needs Attention,0.719,High,2024-11
+C00958,Budget,Email,2025-05-22,405,3,64.71,21.57,5,1,0,0,5,2,2,9,New / Low Engagement,0.615,High,2025-05
+C00959,Budget,Paid Social,2025-06-12,384,2,67.85,33.92,15,0,1,0,5,1,2,8,New / Low Engagement,0.638,High,2025-06
+C00960,Budget,Email,2024-01-27,886,4,134.41,33.6,63,1,1,0,2,3,3,8,Needs Attention,0.534,Medium,2024-01
+C00961,Mid-tier,Referral,2024-04-01,821,9,685.5,76.17,59,2,0,0,3,5,4,12,Needs Attention,0.045,Low,2024-04
+C00962,Budget,Referral,2024-01-12,901,4,118.23,29.56,132,3,0,1,1,3,2,6,Needs Attention,0.699,High,2024-01
+C00963,Budget,Organic Search,2024-09-01,668,4,120.07,30.02,103,1,0,1,1,3,2,6,Needs Attention,0.647,High,2024-09
+C00964,Budget,Direct,2024-07-30,701,6,284.01,47.34,65,0,0,0,2,4,4,10,At Risk (High Value),0.496,Medium,2024-07
+C00965,Mid-tier,Direct,2024-04-04,818,7,483.86,69.12,131,2,0,1,1,4,4,9,At Risk (High Value),0.501,Medium,2024-04
+C00966,Mid-tier,Paid Social,2024-05-30,762,8,423.98,53.0,28,3,0,0,4,4,4,12,Champions,0.286,Low,2024-05
+C00967,Premium,Paid Social,2025-02-21,495,6,728.93,121.49,17,2,0,0,5,4,5,14,Champions,0.301,Medium,2025-02
+C00968,Mid-tier,Referral,2024-02-15,867,13,791.0,60.85,47,1,0,0,3,5,5,13,Needs Attention,0.046,Low,2024-02
+C00969,Mid-tier,Referral,2024-10-06,633,7,735.56,105.08,30,0,1,0,4,4,5,13,Champions,0.035,Low,2024-10
+C00970,Budget,Referral,2024-06-01,760,9,175.94,19.55,43,0,0,0,3,5,3,11,Needs Attention,0.114,Low,2024-06
+C00971,Budget,Email,2024-04-06,816,10,268.51,26.85,68,1,0,0,2,5,4,11,At Risk (High Value),0.084,Low,2024-04
+C00972,Mid-tier,Email,2025-08-17,318,2,130.71,65.36,7,3,0,0,5,1,2,8,New / Low Engagement,0.417,Medium,2025-08
+C00973,Budget,Email,2024-02-20,862,3,87.62,29.21,223,4,0,1,1,2,2,5,Lost / Churned,0.781,High,2024-02
+C00974,Budget,Paid Social,2024-08-10,690,4,89.35,22.34,28,2,0,0,4,3,2,9,Loyal Customers,0.687,High,2024-08
+C00975,Premium,Email,2025-01-20,527,10,2339.24,233.92,11,0,1,0,5,5,5,15,Champions,0.027,Low,2025-01
+C00976,Premium,Referral,2024-10-02,637,24,6041.05,251.71,5,0,0,0,5,5,5,15,Champions,0.027,Low,2024-10
+C00977,Budget,Email,2026-03-25,98,1,26.35,26.35,13,0,0,0,5,1,1,7,New / Low Engagement,0.332,Medium,2026-03
+C00978,Premium,Direct,2025-12-16,197,3,915.28,305.09,0,2,0,0,5,2,5,12,New / Low Engagement,0.119,Low,2025-12
+C00979,Mid-tier,Organic Search,2024-10-15,624,9,776.34,86.26,39,0,0,0,4,5,5,14,Champions,0.015,Low,2024-10
+C00980,Premium,Paid Social,2024-05-20,772,7,2173.56,310.51,102,4,0,1,1,4,5,10,At Risk (High Value),0.743,High,2024-05
+C00981,Budget,Email,2025-06-18,378,1,15.81,15.81,118,4,1,1,1,1,1,3,Lost / Churned,0.729,High,2025-06
+C00982,Premium,Direct,2025-07-03,363,7,2268.78,324.11,8,0,0,0,5,4,5,14,Champions,0.104,Low,2025-07
+C00983,Budget,Email,2024-11-26,582,6,160.83,26.81,36,1,0,0,4,4,3,11,Loyal Customers,0.324,Medium,2024-11
+C00984,Premium,Referral,2025-11-30,213,4,576.23,144.06,9,0,1,0,5,3,4,12,Loyal Customers,0.073,Low,2025-11
+C00985,Budget,Direct,2025-03-12,476,2,27.12,13.56,81,3,0,0,2,1,1,4,Lost / Churned,0.643,High,2025-03
+C00986,Premium,Paid Social,2024-08-05,695,19,3963.71,208.62,32,0,0,0,4,5,5,14,Champions,0.033,Low,2024-08
+C00987,Premium,Paid Social,2024-04-02,820,8,1550.96,193.87,109,4,1,1,1,4,5,10,At Risk (High Value),0.697,High,2024-04
+C00988,Budget,Direct,2025-06-18,378,5,197.96,39.59,30,1,0,0,4,3,3,10,Loyal Customers,0.326,Medium,2025-06
+C00989,Budget,Email,2024-10-26,613,5,226.11,45.22,29,3,0,0,4,3,3,10,Loyal Customers,0.351,Medium,2024-10
+C00990,Premium,Referral,2024-12-14,564,13,2837.66,218.28,24,1,0,0,4,5,5,14,Champions,0.029,Low,2024-12
+C00991,Mid-tier,Email,2026-02-05,146,2,130.97,65.48,14,0,1,0,5,1,2,8,New / Low Engagement,0.209,Low,2026-02
+C00992,Budget,Direct,2024-08-03,697,3,69.18,23.06,77,1,1,0,2,2,2,6,Lost / Churned,0.716,High,2024-08
+C00993,Mid-tier,Direct,2024-01-29,884,16,1354.62,84.66,12,0,0,0,5,5,5,15,Champions,0.02,Low,2024-01
+C00994,Mid-tier,Organic Search,2026-03-30,93,1,65.35,65.35,2,0,1,0,5,1,2,8,New / Low Engagement,0.346,Medium,2026-03
+C00995,Mid-tier,Referral,2025-03-26,462,8,741.54,92.69,3,0,1,0,5,4,5,14,Champions,0.02,Low,2025-03
+C00996,Mid-tier,Email,2024-04-26,796,6,475.66,79.28,36,3,0,0,4,4,4,12,Champions,0.505,Medium,2024-04
+C00997,Budget,Paid Social,2026-03-01,122,0,0.0,0.0,122,4,0,1,1,1,1,3,Lost / Churned,0.989,High,2026-03
+C00998,Budget,Referral,2025-05-06,421,2,44.79,22.4,53,2,0,0,3,1,1,5,Needs Attention,0.64,High,2025-05
+C00999,Mid-tier,Paid Social,2024-04-16,806,3,261.82,87.27,64,2,1,0,2,2,3,7,Lost / Churned,0.696,High,2024-04
+C01000,Budget,Email,2026-01-24,158,1,25.46,25.46,21,1,1,0,4,1,1,6,New / Low Engagement,0.467,Medium,2026-01
+C01001,Budget,Email,2025-04-27,430,2,70.35,35.17,85,2,1,0,2,1,2,5,Lost / Churned,0.592,Medium,2025-04
+C01002,Premium,Organic Search,2025-03-10,478,7,818.47,116.92,37,0,1,0,4,4,5,13,Champions,0.059,Low,2025-03
+C01003,Budget,Paid Social,2025-07-02,364,2,58.63,29.32,75,4,0,0,2,1,1,4,Lost / Churned,0.609,High,2025-07
+C01004,Mid-tier,Email,2025-12-25,188,3,344.7,114.9,4,3,0,0,5,2,4,11,New / Low Engagement,0.253,Low,2025-12
+C01005,Budget,Organic Search,2024-05-17,775,7,280.89,40.13,75,0,0,0,2,4,4,10,At Risk (High Value),0.171,Low,2024-05
+C01006,Mid-tier,Paid Social,2024-09-08,661,9,878.84,97.65,59,1,0,0,3,5,5,13,Needs Attention,0.037,Low,2024-09
+C01007,Premium,Direct,2024-11-27,581,8,993.82,124.23,46,3,1,0,3,4,5,12,Needs Attention,0.186,Low,2024-11
+C01008,Budget,Referral,2024-04-05,817,5,77.35,15.47,123,1,0,1,1,3,2,6,Needs Attention,0.775,High,2024-04
+C01009,Mid-tier,Organic Search,2024-04-12,810,6,532.9,88.82,14,4,1,0,5,4,4,13,Champions,0.463,Medium,2024-04
+C01010,Budget,Email,2024-02-24,858,5,133.7,26.74,43,3,1,0,3,3,3,9,Needs Attention,0.553,Medium,2024-02
+C01011,Mid-tier,Referral,2025-12-13,200,2,105.77,52.88,18,3,1,0,5,1,2,8,New / Low Engagement,0.381,Medium,2025-12
+C01012,Budget,Direct,2025-08-02,333,3,53.57,17.86,39,3,0,0,4,2,1,7,New / Low Engagement,0.647,High,2025-08
+C01013,Mid-tier,Organic Search,2025-01-16,531,9,583.88,64.88,46,0,0,0,3,5,4,12,Needs Attention,0.029,Low,2025-01
+C01014,Budget,Organic Search,2024-06-26,735,5,123.63,24.73,21,1,1,0,4,3,2,9,Loyal Customers,0.599,Medium,2024-06
+C01015,Budget,Organic Search,2024-12-08,570,2,61.3,30.65,14,4,0,0,5,1,1,7,New / Low Engagement,0.625,High,2024-12
+C01016,Budget,Direct,2024-03-03,850,7,259.64,37.09,30,0,1,0,4,4,3,11,Loyal Customers,0.155,Low,2024-03
+C01017,Budget,Paid Social,2024-06-06,755,3,68.85,22.95,194,2,0,1,1,2,2,5,Lost / Churned,0.736,High,2024-06
+C01018,Mid-tier,Direct,2024-08-17,683,9,605.6,67.29,13,2,0,0,5,5,4,14,Champions,0.046,Low,2024-08
+C01019,Budget,Paid Social,2025-04-30,427,3,50.0,16.67,82,2,0,0,2,2,1,5,Lost / Churned,0.67,High,2025-04
+C01020,Budget,Paid Social,2024-04-30,792,12,255.95,21.33,42,0,0,0,3,5,3,11,Needs Attention,0.089,Low,2024-04
+C01021,Mid-tier,Email,2025-11-19,224,3,125.95,41.98,19,1,1,0,4,2,2,8,New / Low Engagement,0.365,Medium,2025-11
+C01022,Mid-tier,Direct,2024-02-04,878,14,1475.56,105.4,52,0,1,0,3,5,5,13,Needs Attention,0.033,Low,2024-02
+C01023,Mid-tier,Organic Search,2025-09-27,277,5,418.12,83.62,50,0,0,0,3,3,4,10,Needs Attention,0.195,Low,2025-09
+C01024,Premium,Organic Search,2024-07-29,702,10,2949.4,294.94,58,0,0,0,3,5,5,13,Needs Attention,0.034,Low,2024-07
+C01025,Budget,Direct,2025-01-12,535,5,137.15,27.43,22,1,0,0,4,3,3,10,Loyal Customers,0.465,Medium,2025-01
+C01026,Budget,Referral,2024-08-11,689,3,88.06,29.35,104,2,0,1,1,2,2,5,Lost / Churned,0.694,High,2024-08
+C01027,Budget,Referral,2024-10-16,623,2,54.58,27.29,61,4,0,0,2,1,1,4,Lost / Churned,0.625,High,2024-10
+C01028,Mid-tier,Direct,2024-08-14,686,17,1968.17,115.77,18,0,0,0,5,5,5,15,Champions,0.018,Low,2024-08
+C01029,Mid-tier,Organic Search,2025-04-28,429,5,360.37,72.07,9,2,1,0,5,3,4,12,Loyal Customers,0.432,Medium,2025-04
+C01030,Budget,Referral,2024-04-04,818,4,77.52,19.38,218,0,0,1,1,3,2,6,Needs Attention,0.715,High,2024-04
+C01031,Budget,Direct,2025-08-29,306,0,0.0,0.0,306,2,0,1,1,1,1,3,Lost / Churned,0.979,High,2025-08
+C01032,Mid-tier,Email,2025-07-23,343,1,140.93,140.93,157,1,1,1,1,1,3,5,Lost / Churned,0.594,Medium,2025-07
+C01033,Budget,Referral,2025-12-30,183,1,45.78,45.78,62,0,1,0,2,1,1,4,Lost / Churned,0.471,Medium,2025-12
+C01034,Budget,Email,2025-07-23,343,3,95.7,31.9,3,2,0,0,5,2,2,9,New / Low Engagement,0.586,Medium,2025-07
+C01035,Mid-tier,Organic Search,2025-11-20,223,1,127.52,127.52,100,1,1,1,1,1,2,4,Lost / Churned,0.601,High,2025-11
+C01036,Budget,Paid Social,2026-01-07,175,1,28.3,28.3,70,0,1,0,2,1,1,4,Lost / Churned,0.512,Medium,2026-01
+C01037,Budget,Organic Search,2025-07-11,355,1,41.43,41.43,141,3,1,1,1,1,1,3,Lost / Churned,0.712,High,2025-07
+C01038,Budget,Paid Social,2025-06-16,380,1,33.96,33.96,193,0,1,1,1,1,1,3,Lost / Churned,0.72,High,2025-06
+C01039,Budget,Email,2024-02-14,868,6,95.64,15.94,141,1,1,1,1,4,2,7,At Risk (High Value),0.794,High,2024-02
+C01040,Budget,Organic Search,2025-06-28,368,2,40.38,20.19,73,2,0,0,2,1,1,4,Lost / Churned,0.681,High,2025-06
+C01041,Mid-tier,Referral,2024-09-09,660,11,1171.97,106.54,44,0,0,0,3,5,5,13,Needs Attention,0.017,Low,2024-09
+C01042,Budget,Paid Social,2024-04-11,811,2,58.42,29.21,276,1,0,1,1,1,1,3,Lost / Churned,0.784,High,2024-04
+C01043,Premium,Email,2025-09-10,294,3,449.5,149.83,38,3,0,0,4,2,4,10,New / Low Engagement,0.163,Low,2025-09
+C01044,Budget,Email,2024-04-07,815,10,357.18,35.72,48,1,0,0,3,5,4,12,Needs Attention,0.086,Low,2024-04
+C01045,Mid-tier,Paid Social,2024-05-19,773,18,1863.37,103.52,6,0,0,0,5,5,5,15,Champions,0.029,Low,2024-05
+C01046,Budget,Paid Social,2024-06-03,758,4,105.95,26.49,60,1,0,0,3,3,2,8,Needs Attention,0.635,High,2024-06
+C01047,Budget,Organic Search,2026-02-03,148,0,0.0,0.0,148,2,1,1,1,1,1,3,Lost / Churned,0.982,High,2026-02
+C01048,Mid-tier,Paid Social,2025-12-20,193,3,281.63,93.88,2,0,1,0,5,2,4,11,New / Low Engagement,0.279,Low,2025-12
+C01049,Mid-tier,Email,2025-02-26,490,5,298.94,59.79,5,4,0,0,5,3,4,12,Loyal Customers,0.367,Medium,2025-02
+C01050,Budget,Paid Social,2024-10-13,626,2,52.41,26.2,187,4,0,1,1,1,1,3,Lost / Churned,0.708,High,2024-10
+C01051,Budget,Email,2025-06-07,389,4,104.78,26.2,75,0,0,0,2,3,2,7,Needs Attention,0.261,Low,2025-06
+C01052,Budget,Organic Search,2024-05-26,766,8,348.51,43.56,36,1,1,0,4,4,4,12,Champions,0.265,Low,2024-05
+C01053,Mid-tier,Organic Search,2024-10-20,619,5,569.3,113.86,56,2,0,0,3,3,4,10,Needs Attention,0.384,Medium,2024-10
+C01054,Budget,Paid Social,2025-12-11,202,1,16.35,16.35,46,2,1,0,3,1,1,5,Needs Attention,0.495,Medium,2025-12
+C01055,Budget,Email,2025-10-07,267,2,44.41,22.2,19,3,0,0,4,1,1,6,New / Low Engagement,0.549,Medium,2025-10
+C01056,Mid-tier,Direct,2024-10-26,613,9,795.84,88.43,35,0,1,0,4,5,5,14,Champions,0.019,Low,2024-10
+C01057,Budget,Email,2024-10-13,626,4,144.65,36.16,12,0,1,0,5,3,3,11,Loyal Customers,0.373,Medium,2024-10
+C01058,Budget,Direct,2026-01-02,180,1,37.75,37.75,83,0,0,0,2,1,1,4,Lost / Churned,0.435,Medium,2026-01
+C01059,Mid-tier,Referral,2024-09-18,651,12,1164.66,97.05,54,0,1,0,3,5,5,13,Needs Attention,0.021,Low,2024-09
+C01060,Mid-tier,Paid Social,2025-05-10,417,6,531.89,88.65,53,0,0,0,3,4,4,11,Needs Attention,0.203,Low,2025-05
+C01061,Budget,Direct,2024-07-31,700,6,173.89,28.98,26,1,1,0,4,4,3,11,Loyal Customers,0.557,Medium,2024-07
+C01062,Mid-tier,Organic Search,2025-11-28,215,1,46.73,46.73,9,4,0,0,5,1,1,7,New / Low Engagement,0.498,Medium,2025-11
+C01063,Mid-tier,Referral,2024-07-28,703,8,440.4,55.05,41,0,0,0,3,4,4,11,Needs Attention,0.112,Low,2024-07
+C01064,Mid-tier,Paid Social,2025-07-22,344,2,262.89,131.44,25,4,0,0,4,1,4,9,New / Low Engagement,0.445,Medium,2025-07
+C01065,Budget,Email,2025-10-30,244,1,24.17,24.17,13,0,0,0,5,1,1,7,New / Low Engagement,0.539,Medium,2025-10
+C01066,Mid-tier,Referral,2024-05-24,768,8,531.71,66.46,67,1,0,0,2,4,4,10,At Risk (High Value),0.094,Low,2024-05
+C01067,Budget,Paid Social,2024-07-18,713,4,110.72,27.68,32,0,0,0,4,3,2,9,Loyal Customers,0.55,Medium,2024-07
+C01068,Mid-tier,Referral,2024-09-06,663,8,959.36,119.92,97,1,0,1,2,4,5,11,At Risk (High Value),0.106,Low,2024-09
+C01069,Mid-tier,Direct,2024-07-27,704,8,480.83,60.1,31,1,1,0,4,4,4,12,Champions,0.207,Low,2024-07
+C01070,Budget,Direct,2024-05-25,767,9,219.94,24.44,22,0,0,0,4,5,3,12,Loyal Customers,0.091,Low,2024-05
+C01071,Budget,Paid Social,2024-08-28,672,4,87.39,21.85,120,2,1,1,1,3,2,6,Needs Attention,0.713,High,2024-08
+C01072,Mid-tier,Referral,2025-06-28,368,6,668.41,111.4,15,1,0,0,5,4,4,13,Champions,0.26,Low,2025-06
+C01073,Premium,Organic Search,2025-06-08,388,7,2154.62,307.8,25,4,0,0,4,4,5,13,Champions,0.237,Low,2025-06
+C01074,Premium,Email,2025-05-24,403,3,1134.47,378.16,107,1,1,1,1,2,5,8,Lost / Churned,0.567,Medium,2025-05
+C01075,Mid-tier,Organic Search,2025-02-19,497,5,570.83,114.17,8,2,1,0,5,3,4,12,Loyal Customers,0.378,Medium,2025-02
+C01076,Mid-tier,Paid Social,2025-04-15,442,9,948.93,105.44,35,0,0,0,4,5,5,14,Champions,0.012,Low,2025-04
+C01077,Budget,Email,2024-11-26,582,3,143.29,47.76,47,0,1,0,3,2,3,8,Needs Attention,0.399,Medium,2024-11
+C01078,Budget,Email,2024-12-03,575,2,61.01,30.51,78,1,0,0,2,1,1,4,Lost / Churned,0.649,High,2024-12
+C01079,Mid-tier,Referral,2025-06-22,374,2,124.58,62.29,114,2,0,1,1,1,2,4,Lost / Churned,0.53,Medium,2025-06
+C01080,Premium,Referral,2025-10-16,258,4,726.99,181.75,60,0,1,0,3,3,5,11,Needs Attention,0.077,Low,2025-10
+C01081,Budget,Direct,2024-12-18,560,5,109.89,21.98,81,0,1,0,2,3,2,7,Needs Attention,0.5,Medium,2024-12
+C01082,Budget,Direct,2025-04-07,450,3,89.12,29.71,109,2,0,1,1,2,2,5,Lost / Churned,0.64,High,2025-04
+C01083,Budget,Email,2024-09-18,651,4,77.99,19.5,85,3,0,0,2,3,2,7,Needs Attention,0.611,High,2024-09
+C01084,Premium,Paid Social,2025-11-13,230,5,1503.11,300.62,51,0,1,0,3,3,5,11,Needs Attention,0.077,Low,2025-11
+C01085,Mid-tier,Email,2025-01-08,539,10,767.86,76.79,39,1,0,0,4,5,5,14,Champions,0.027,Low,2025-01
+C01086,Mid-tier,Paid Social,2025-08-03,332,5,261.43,52.29,33,0,0,0,4,3,3,10,Loyal Customers,0.269,Low,2025-08
+C01087,Budget,Paid Social,2025-12-06,207,0,0.0,0.0,207,4,1,1,1,1,1,3,Lost / Churned,0.965,High,2025-12
+C01088,Budget,Referral,2024-08-20,680,5,213.39,42.68,82,1,1,0,2,3,3,8,Needs Attention,0.528,Medium,2024-08
+C01089,Budget,Referral,2024-07-08,723,6,255.73,42.62,93,0,0,1,2,4,3,9,At Risk (High Value),0.518,Medium,2024-07
+C01090,Mid-tier,Direct,2024-08-25,675,10,653.67,65.37,64,2,0,0,2,5,4,11,At Risk (High Value),0.043,Low,2024-08
+C01091,Mid-tier,Email,2025-02-05,511,3,178.97,59.66,47,4,0,0,3,2,3,8,Needs Attention,0.392,Medium,2025-02
+C01092,Premium,Referral,2024-12-09,569,6,764.96,127.49,42,1,0,0,3,4,5,12,Needs Attention,0.27,Low,2024-12
+C01093,Mid-tier,Organic Search,2024-05-28,764,9,667.65,74.18,49,1,0,0,3,5,4,12,Needs Attention,0.039,Low,2024-05
+C01094,Mid-tier,Organic Search,2025-12-03,210,1,80.85,80.85,38,4,0,0,4,1,2,7,New / Low Engagement,0.47,Medium,2025-12
+C01095,Mid-tier,Email,2025-09-11,293,1,43.28,43.28,173,4,0,1,1,1,1,3,Lost / Churned,0.735,High,2025-09
+C01096,Budget,Direct,2024-03-26,827,3,112.43,37.48,197,1,0,1,1,2,2,5,Lost / Churned,0.697,High,2024-03
+C01097,Budget,Organic Search,2025-01-02,545,4,79.42,19.86,74,1,1,0,2,3,2,7,Needs Attention,0.616,High,2025-01
+C01098,Mid-tier,Direct,2024-09-06,663,7,616.0,88.0,14,0,1,0,5,4,4,13,Champions,0.07,Low,2024-09
+C01099,Budget,Email,2025-07-08,358,4,104.69,26.17,44,3,0,0,3,3,2,8,Needs Attention,0.396,Medium,2025-07
+C01100,Budget,Paid Social,2024-06-26,735,6,99.68,16.61,95,0,0,1,2,4,2,8,At Risk (High Value),0.686,High,2024-06
+C01101,Mid-tier,Referral,2025-10-25,249,1,92.08,92.08,133,0,1,1,1,1,2,4,Lost / Churned,0.652,High,2025-10
+C01102,Premium,Email,2024-04-26,796,27,5369.2,198.86,25,0,0,0,4,5,5,14,Champions,0.027,Low,2024-04
+C01103,Budget,Paid Social,2024-10-29,610,10,344.48,34.45,18,0,0,0,5,5,4,14,Champions,0.074,Low,2024-10
+C01104,Mid-tier,Direct,2024-04-26,796,9,784.55,87.17,48,4,0,0,3,5,5,13,Needs Attention,0.062,Low,2024-04
+C01105,Mid-tier,Direct,2025-11-02,241,2,104.84,52.42,41,3,0,0,3,1,2,6,Needs Attention,0.423,Medium,2025-11
+C01106,Budget,Referral,2025-03-03,485,2,57.14,28.57,3,1,0,0,5,1,1,7,New / Low Engagement,0.623,High,2025-03
+C01107,Premium,Referral,2025-02-20,496,8,2464.08,308.01,32,1,0,0,4,4,5,13,Champions,0.105,Low,2025-02
+C01108,Budget,Paid Social,2025-10-20,254,1,32.56,32.56,13,1,0,0,5,1,1,7,New / Low Engagement,0.603,High,2025-10
+C01109,Premium,Paid Social,2025-03-07,481,10,3141.9,314.19,16,0,0,0,5,5,5,15,Champions,0.079,Low,2025-03
+C01110,Premium,Organic Search,2025-03-24,464,12,3269.32,272.44,16,1,0,0,5,5,5,15,Champions,0.032,Low,2025-03
+C01111,Mid-tier,Referral,2026-03-04,119,2,214.51,107.25,13,1,0,0,5,1,3,9,New / Low Engagement,0.295,Low,2026-03
+C01112,Premium,Direct,2025-09-11,293,5,1594.67,318.93,42,1,0,0,3,3,5,11,Needs Attention,0.118,Low,2025-09
+C01113,Budget,Referral,2024-01-12,901,5,190.45,38.09,40,0,1,0,3,3,3,9,Needs Attention,0.466,Medium,2024-01
+C01114,Mid-tier,Referral,2024-10-24,615,6,434.12,72.35,0,4,0,0,5,4,4,13,Champions,0.468,Medium,2024-10
+C01115,Budget,Direct,2024-10-18,621,7,122.74,17.53,51,0,0,0,3,4,2,9,Needs Attention,0.182,Low,2024-10
+C01116,Premium,Organic Search,2025-10-11,263,8,2542.48,317.81,19,0,0,0,4,4,5,13,Champions,0.071,Low,2025-10
+C01117,Budget,Paid Social,2025-06-08,388,5,195.7,39.14,57,0,0,0,3,3,3,9,Needs Attention,0.276,Low,2025-06
+C01118,Budget,Paid Social,2026-01-14,168,1,28.3,28.3,94,1,1,1,2,1,1,4,Lost / Churned,0.541,Medium,2026-01
+C01119,Budget,Referral,2024-06-16,745,4,207.5,51.88,61,1,0,0,2,3,3,8,Needs Attention,0.562,Medium,2024-06
+C01120,Mid-tier,Email,2025-02-18,498,9,645.94,71.77,32,0,0,0,4,5,4,13,Champions,0.016,Low,2025-02
+C01121,Premium,Email,2025-08-21,314,2,265.49,132.75,64,1,0,0,2,1,4,7,Lost / Churned,0.184,Low,2025-08
+C01122,Budget,Referral,2025-02-05,511,3,96.91,32.3,128,1,1,1,1,2,2,5,Lost / Churned,0.636,High,2025-02
+C01123,Mid-tier,Paid Social,2024-10-17,622,7,652.26,93.18,77,0,0,0,2,4,4,10,At Risk (High Value),0.051,Low,2024-10
+C01124,Mid-tier,Paid Social,2024-12-05,573,5,529.33,105.87,14,4,0,0,5,3,4,12,Loyal Customers,0.384,Medium,2024-12
+C01125,Budget,Paid Social,2026-02-15,136,0,0.0,0.0,136,3,0,1,1,1,1,3,Lost / Churned,0.986,High,2026-02
+C01126,Budget,Organic Search,2024-01-23,890,8,317.38,39.67,43,0,0,0,3,4,4,11,Needs Attention,0.16,Low,2024-01
+C01127,Mid-tier,Paid Social,2025-10-05,269,3,230.52,76.84,26,2,0,0,4,2,3,9,New / Low Engagement,0.334,Medium,2025-10
+C01128,Mid-tier,Organic Search,2025-04-04,453,2,270.63,135.31,107,3,1,1,1,1,4,6,Lost / Churned,0.651,High,2025-04
+C01129,Budget,Direct,2024-11-16,592,3,116.64,38.88,86,3,0,0,2,2,2,6,Lost / Churned,0.603,High,2024-11
+C01130,Mid-tier,Referral,2024-05-21,771,8,618.83,77.35,77,1,0,0,2,4,4,10,At Risk (High Value),0.09,Low,2024-05
+C01131,Mid-tier,Organic Search,2025-08-07,328,2,181.57,90.78,91,2,0,1,2,1,3,6,Lost / Churned,0.501,Medium,2025-08
+C01132,Mid-tier,Email,2025-01-09,538,2,166.48,83.24,51,3,0,0,3,1,3,7,Needs Attention,0.4,Medium,2025-01
+C01133,Budget,Email,2024-01-30,883,6,265.19,44.2,100,0,1,1,1,4,4,9,At Risk (High Value),0.422,Medium,2024-01
+C01134,Budget,Referral,2025-02-15,501,7,207.79,29.68,23,0,0,0,4,4,3,11,Loyal Customers,0.101,Low,2025-02
+C01135,Budget,Direct,2024-03-10,843,9,191.2,21.24,70,0,1,0,2,5,3,10,At Risk (High Value),0.105,Low,2024-03
+C01136,Mid-tier,Paid Social,2024-09-24,645,4,267.93,66.98,46,3,1,0,3,3,4,10,Needs Attention,0.647,High,2024-09
+C01137,Mid-tier,Email,2025-02-27,489,3,204.35,68.12,85,1,1,0,2,2,3,7,Lost / Churned,0.474,Medium,2025-02
+C01138,Premium,Referral,2025-07-01,365,4,1130.56,282.64,52,4,0,0,3,3,5,11,Needs Attention,0.23,Low,2025-07
+C01139,Mid-tier,Organic Search,2024-06-23,738,12,1421.55,118.46,27,0,0,0,4,5,5,14,Champions,0.038,Low,2024-06
+C01140,Budget,Organic Search,2025-06-11,385,2,50.81,25.41,0,0,1,0,5,1,1,7,New / Low Engagement,0.623,High,2025-06
+C01141,Mid-tier,Organic Search,2024-11-24,584,5,335.61,67.12,18,3,1,0,5,3,4,12,Loyal Customers,0.551,Medium,2024-11
+C01142,Mid-tier,Referral,2024-11-06,602,3,142.2,47.4,86,4,0,0,2,2,3,7,Lost / Churned,0.527,Medium,2024-11
+C01143,Mid-tier,Organic Search,2025-03-05,483,3,286.78,95.59,74,2,0,0,2,2,4,8,Lost / Churned,0.563,Medium,2025-03
+C01144,Mid-tier,Email,2025-05-30,397,8,770.89,96.36,13,0,0,0,5,4,5,14,Champions,0.008,Low,2025-05
+C01145,Budget,Paid Social,2024-06-10,751,10,215.27,21.53,10,1,0,0,5,5,3,13,Loyal Customers,0.127,Low,2024-06
+C01146,Mid-tier,Referral,2025-05-03,424,5,312.82,62.56,44,0,0,0,3,3,4,10,Needs Attention,0.313,Medium,2025-05
+C01147,Budget,Paid Social,2024-08-13,687,5,160.48,32.1,116,1,0,1,1,3,3,7,Needs Attention,0.624,High,2024-08
+C01148,Mid-tier,Paid Social,2025-07-23,343,3,206.21,68.74,74,1,0,0,2,2,3,7,Lost / Churned,0.387,Medium,2025-07
+C01149,Premium,Direct,2025-08-23,312,4,1025.59,256.4,16,2,0,0,5,3,5,13,Loyal Customers,0.136,Low,2025-08
+C01150,Budget,Organic Search,2026-01-23,159,2,62.73,31.37,77,0,0,0,2,1,2,5,Lost / Churned,0.301,Medium,2026-01
+C01151,Budget,Direct,2026-02-05,146,0,0.0,0.0,146,0,0,1,1,1,1,3,Lost / Churned,0.984,High,2026-02
+C01152,Budget,Direct,2025-11-10,233,2,43.33,21.66,5,1,1,0,5,1,1,7,New / Low Engagement,0.532,Medium,2025-11
+C01153,Premium,Direct,2024-12-17,561,8,1472.91,184.11,20,2,0,0,4,4,5,13,Champions,0.217,Low,2024-12
+C01154,Budget,Direct,2025-12-26,187,0,0.0,0.0,187,4,1,1,1,1,1,3,Lost / Churned,0.974,High,2025-12
+C01155,Budget,Paid Social,2025-03-14,474,2,60.2,30.1,132,3,0,1,1,1,1,3,Lost / Churned,0.655,High,2025-03
+C01156,Budget,Referral,2026-03-08,115,1,46.39,46.39,47,0,0,0,3,1,1,5,Needs Attention,0.351,Medium,2026-03
+C01157,Budget,Paid Social,2024-12-25,553,4,149.65,37.41,63,0,1,0,2,3,3,8,Needs Attention,0.487,Medium,2024-12
+C01158,Budget,Direct,2024-06-20,741,9,302.51,33.61,44,0,0,0,3,5,4,12,Needs Attention,0.104,Low,2024-06
+C01159,Budget,Email,2024-02-11,871,6,228.72,38.12,42,3,0,0,3,4,3,10,Needs Attention,0.492,Medium,2024-02
+C01160,Mid-tier,Organic Search,2024-06-23,738,4,414.07,103.52,59,4,0,0,3,3,4,10,Needs Attention,0.653,High,2024-06
+C01161,Budget,Paid Social,2025-09-13,291,1,29.43,29.43,159,1,1,1,1,1,1,3,Lost / Churned,0.711,High,2025-09
+C01162,Mid-tier,Organic Search,2025-11-13,230,2,204.65,102.33,61,1,1,0,2,1,3,6,Lost / Churned,0.365,Medium,2025-11
+C01163,Mid-tier,Direct,2026-03-10,113,2,132.79,66.4,33,0,0,0,4,1,2,7,New / Low Engagement,0.226,Low,2026-03
+C01164,Budget,Email,2025-03-20,468,1,30.81,30.81,228,1,1,1,1,1,1,3,Lost / Churned,0.727,High,2025-03
+C01165,Mid-tier,Referral,2024-08-15,685,10,1275.87,127.59,27,1,0,0,4,5,5,14,Champions,0.05,Low,2024-08
+C01166,Budget,Referral,2025-12-11,202,3,91.68,30.56,25,0,0,0,4,2,2,8,New / Low Engagement,0.362,Medium,2025-12
+C01167,Premium,Referral,2025-04-23,434,9,1361.0,151.22,44,0,0,0,3,5,5,13,Needs Attention,0.033,Low,2025-04
+C01168,Mid-tier,Email,2024-01-02,911,16,1011.69,63.23,9,0,0,0,5,5,5,15,Champions,0.033,Low,2024-01
+C01169,Budget,Referral,2025-08-15,320,2,95.42,47.71,107,1,0,1,1,1,2,4,Lost / Churned,0.594,Medium,2025-08
+C01170,Budget,Referral,2025-12-21,192,0,0.0,0.0,192,1,0,1,1,1,1,3,Lost / Churned,0.97,High,2025-12
+C01171,Budget,Organic Search,2024-08-06,694,3,66.46,22.15,61,0,1,0,2,2,2,6,Lost / Churned,0.694,High,2024-08
+C01172,Premium,Paid Social,2024-11-17,591,10,2135.23,213.52,32,1,0,0,4,5,5,14,Champions,0.046,Low,2024-11
+C01173,Mid-tier,Direct,2025-02-03,513,3,268.66,89.55,62,0,1,0,2,2,4,8,Lost / Churned,0.446,Medium,2025-02
+C01174,Mid-tier,Direct,2025-08-04,331,7,819.35,117.05,8,0,0,0,5,4,5,14,Champions,0.023,Low,2025-08
+C01175,Budget,Email,2024-07-11,720,9,262.73,29.19,1,0,1,0,5,5,3,13,Loyal Customers,0.062,Low,2024-07
+C01176,Budget,Email,2024-01-12,901,5,93.7,18.74,130,3,0,1,1,3,2,6,Needs Attention,0.796,High,2024-01
+C01177,Budget,Organic Search,2025-10-13,261,1,26.83,26.83,20,1,1,0,4,1,1,6,New / Low Engagement,0.568,Medium,2025-10
+C01178,Budget,Email,2025-08-11,324,1,27.24,27.24,147,3,1,1,1,1,1,3,Lost / Churned,0.683,High,2025-08
+C01179,Budget,Organic Search,2025-08-25,310,3,101.43,33.81,35,0,0,0,4,2,2,8,New / Low Engagement,0.363,Medium,2025-08
+C01180,Budget,Referral,2025-11-08,235,1,58.62,58.62,92,1,0,1,2,1,1,4,Lost / Churned,0.595,Medium,2025-11
+C01181,Budget,Direct,2024-05-25,767,4,136.62,34.16,96,0,1,1,2,3,3,8,Needs Attention,0.658,High,2024-05
+C01182,Mid-tier,Organic Search,2025-07-17,349,1,102.15,102.15,143,2,0,1,1,1,2,4,Lost / Churned,0.638,High,2025-07
+C01183,Budget,Paid Social,2026-02-13,138,0,0.0,0.0,138,2,0,1,1,1,1,3,Lost / Churned,0.983,High,2026-02
+C01184,Budget,Referral,2024-03-27,826,12,332.66,27.72,8,0,0,0,5,5,4,14,Champions,0.099,Low,2024-03
+C01185,Budget,Email,2024-09-16,653,7,234.06,33.44,61,1,0,0,2,4,3,9,At Risk (High Value),0.175,Low,2024-09
+C01186,Mid-tier,Email,2026-02-17,134,2,156.71,78.36,7,0,0,0,5,1,3,9,New / Low Engagement,0.148,Low,2026-02
+C01187,Budget,Organic Search,2024-11-05,603,2,71.54,35.77,57,3,0,0,3,1,2,6,Needs Attention,0.658,High,2024-11
+C01188,Premium,Referral,2024-06-15,746,13,2697.55,207.5,59,2,0,0,3,5,5,13,Needs Attention,0.055,Low,2024-06
+C01189,Mid-tier,Paid Social,2025-10-27,247,2,187.62,93.81,65,0,1,0,2,1,3,6,Lost / Churned,0.297,Low,2025-10
+C01190,Budget,Paid Social,2025-08-06,329,2,78.97,39.48,143,0,1,1,1,1,2,4,Lost / Churned,0.64,High,2025-08
+C01191,Mid-tier,Referral,2024-05-06,786,5,273.48,54.7,20,0,0,0,4,3,4,11,Loyal Customers,0.556,Medium,2024-05
+C01192,Budget,Organic Search,2025-01-21,526,1,37.03,37.03,191,2,0,1,1,1,1,3,Lost / Churned,0.744,High,2025-01
+C01193,Mid-tier,Email,2024-11-26,582,8,742.65,92.83,33,0,0,0,4,4,5,13,Champions,0.01,Low,2024-11
+C01194,Budget,Paid Social,2025-03-30,458,1,35.55,35.55,221,4,0,1,1,1,1,3,Lost / Churned,0.729,High,2025-03
+C01195,Mid-tier,Email,2025-07-11,355,4,295.61,73.9,80,0,0,0,2,3,4,9,Needs Attention,0.185,Low,2025-07
+C01196,Mid-tier,Paid Social,2025-07-06,360,3,371.1,123.7,37,2,1,0,4,2,4,10,New / Low Engagement,0.454,Medium,2025-07
+C01197,Budget,Direct,2025-02-05,511,3,60.76,20.25,140,0,1,1,1,2,1,4,Lost / Churned,0.699,High,2025-02
+C01198,Budget,Organic Search,2024-05-30,762,4,151.29,37.82,131,2,1,1,1,3,3,7,Needs Attention,0.723,High,2024-05
+C01199,Budget,Email,2024-11-23,585,7,236.46,33.78,37,0,1,0,4,4,3,11,Loyal Customers,0.062,Low,2024-11
+C01200,Budget,Organic Search,2026-03-25,98,1,13.28,13.28,16,1,0,0,5,1,1,7,New / Low Engagement,0.431,Medium,2026-03
